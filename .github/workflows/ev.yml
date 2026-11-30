@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "demo = testnotis, cloud = riktig scan"
+        description: "demo = testnotis, cloud = enligt schema, broad = bred scan nu, lineup = startelvescan nu, report = rapport nu"
         default: "demo"
         required: false
 
@@ -30,17 +30,21 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_STATUS_CHAT_ID: ${{ secrets.TELEGRAM_STATUS_CHAT_ID }}
         run: |
-          if [ "${{ inputs.mode }}" = "cloud" ]; then
-            python ev_scanner.py --cloud
-          else
-            python ev_scanner.py --demo
-          fi
-      - name: Spara vilka spel som redan notifierats
+          case "${{ inputs.mode }}" in
+            cloud)  python ev_scanner.py --cloud ;;
+            broad)  python ev_scanner.py --broad ;;
+            lineup) python ev_scanner.py --lineup ;;
+            report) python ev_scanner.py --report ;;
+            *)      python ev_scanner.py --demo ;;
+          esac
+      - name: Spara logg och notisstatus
+        if: always()
         run: |
           git config user.name "ev-bot"
           git config user.email "ev-bot@users.noreply.github.com"
-          git add -A ev_sent.json 2>/dev/null || true
-          git commit -m "uppdatera ev_sent.json" || echo "inget nytt"
+          for f in ev_sent.json bets_log.csv; do [ -f "$f" ] && git add "$f"; done
+          git commit -m "uppdatera logg" || echo "inget nytt"
           git pull --rebase || true
           git push || echo "push misslyckades"
