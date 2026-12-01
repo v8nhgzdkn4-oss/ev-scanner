@@ -1,5 +1,5 @@
 logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,ev_pin,pin_odds,stake_kr,pin_close_fair,clv,score,result,profit_kr
-2026-12-01T07:01:20+00:00,1b4941c1e2d2651f135be59499da24e5,soccer_spain_copa_del_rey,Antequera CF – Levante,Antequera CF,Levante,2026-12-01T18:00:00+00:00,h2h,1,,4.9,4.611,0.0627,0.0751,4.03,600,4.419,0.1088,,,
+2026-12-01T07:01:20+00:00,1b4941c1e2d2651f135be59499da24e5,soccer_spain_copa_del_rey,Antequera CF – Levante,Antequera CF,Levante,2026-12-01T18:00:00+00:00,h2h,1,,4.9,4.611,0.0627,0.0751,4.03,600,3.936,0.2448,,,
 2026-12-01T07:01:20+00:00,65782fd722b1baa782b0a2a140d3a81a,soccer_england_league2,Northampton Town – Fleetwood Town,Northampton Town,Fleetwood Town,2026-12-01T19:45:00+00:00,h2h,2,,2.25,2.180,0.0322,0.0420,2.08,950,2.598,-0.1339,,,
 2026-12-01T07:01:20+00:00,9231a872e0ad940d6ac62c6f54fcf5ca,soccer_germany_dfb_pokal,Borussia Monchengladbach – SV Darmstadt 98,Borussia Monchengladbach,SV Darmstadt 98,2026-12-01T19:45:00+00:00,totals,Under 3.5,3.5,1.73,1.689,0.0242,0.0242,3.0 1.85/2.03,1250,1.686,0.0263,,,
 2026-12-01T07:01:20+00:00,5f5235df01a384e23ff224101ff175e1,soccer_epl,Brentford – Arsenal,Brentford,Arsenal,2026-12-02T20:15:00+00:00,h2h,1,,4.4,4.160,0.0576,0.0576,3.98,650,4.164,0.0568,,,
