@@ -31,7 +31,10 @@ MAX_STAKE_PCT      = 0.015    # max 1,5 % av bankrullen per spel
 STAKE_ROUND        = 50       # avrunda insats till närmaste 50 kr
 
 # EV-krav beroende på odds: (max_odds, min_ev)
-EV_TIERS           = [(999, 0.01)]   # 1 % EV på alla odds
+# Minsta EV per oddsintervall: (max-odds, min-EV)
+EV_TIERS_BROAD     = [(2.50, 0.03), (5.00, 0.04), (999, 0.05)]  # breda scanningen 08/13/18
+EV_TIERS_LINEUP    = [(999, 0.01)]                               # startelva-scanningen: 1 % på alla odds
+EV_TIERS           = EV_TIERS_LINEUP
 MIN_EV_PIN         = 0.0      # och aldrig negativt mot Pinnacle ensam
 PIN_WEIGHT         = 0.70     # vikt för Pinnacle i fair-sannolikheten (resten Betfair)
 MAX_ODDS_AGE_MIN   = 15       # ignorera odds som inte uppdaterats på X minuter
@@ -118,10 +121,11 @@ def fair_odds_ou(lam, line, side):
         else: lo = m
     return m
 
-def min_ev_for(odds):
-    for mx, ev in EV_TIERS:
+def min_ev_for(odds, tiers=None):
+    tiers = tiers or EV_TIERS
+    for mx, ev in tiers:
         if odds <= mx: return ev
-    return EV_TIERS[-1][1]
+    return tiers[-1][1]
 
 def kelly_stake(p, odds):
     """1/4 Kelly i kronor, med tak. p = fair sannolikhet (för O/U: 1/fair odds)."""
@@ -169,7 +173,7 @@ def totals(bm):
 # ================= SCAN =================
 n_matches, checked = 0, []
 
-def scan(start_min=10, end_min=30 * 60, ignore_thresholds=False):
+def scan(start_min=10, end_min=30 * 60, ignore_thresholds=False, tiers=None):
     """Returnerar lista med spel. Uppdaterar även CLV i loggen för matcher som scannas."""
     global n_matches, checked
     n_matches, checked = 0, []
@@ -217,7 +221,7 @@ def scan(start_min=10, end_min=30 * 60, ignore_thresholds=False):
                 f = [PIN_WEIGHT * a + (1 - PIN_WEIGHT) * b for a, b in zip(fp, fb)] if fb else fp
                 for i in range(3):
                     ev, ev_pin = U[i] * f[i] - 1, U[i] * fp[i] - 1
-                    if ignore_thresholds or (ev >= min_ev_for(U[i]) and ev_pin >= MIN_EV_PIN):
+                    if ignore_thresholds or (ev >= min_ev_for(U[i], tiers) and ev_pin >= MIN_EV_PIN):
                         picks.append(dict(event_id=e["id"], lg=lg, home=home, away=away, ko=ko,
                             market="h2h", bet=labels[i], line="", odds=U[i], p=f[i], fair=1 / f[i],
                             ev=ev, ev_pin=ev_pin, ev_bf=(U[i] * fb[i] - 1) if fb else None,
@@ -228,7 +232,7 @@ def scan(start_min=10, end_min=30 * 60, ignore_thresholds=False):
             if lam and ut:
                 for side in ("Over", "Under"):
                     ev = ou_ev(lam, ut["point"], side, ut[side])
-                    if ignore_thresholds or ev >= min_ev_for(ut[side]):
+                    if ignore_thresholds or ev >= min_ev_for(ut[side], tiers):
                         fo = fair_odds_ou(lam, ut["point"], side)
                         picks.append(dict(event_id=e["id"], lg=lg, home=home, away=away, ko=ko,
                             market="totals", bet=f"{'Över' if side == 'Over' else 'Under'} {ut['point']}",
@@ -381,8 +385,8 @@ def load_state():
     except Exception: return {}
 
 def run_once(mode="normal"):
-    if mode == "broad":   picks = scan(10, BROAD_DAYS * 24 * 60)
-    elif mode == "lineup": picks = scan(LINEUP_MIN, LINEUP_MAX)
+    if mode == "broad":   picks = scan(10, BROAD_DAYS * 24 * 60, tiers=EV_TIERS_BROAD)
+    elif mode == "lineup": picks = scan(LINEUP_MIN, LINEUP_MAX, tiers=EV_TIERS_LINEUP)
     else:                 picks = scan()
     for p in picks: p["stake"] = kelly_stake(p["p"], p["odds"])
     state = load_state(); new = []
