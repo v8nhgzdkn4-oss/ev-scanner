@@ -71,4 +71,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-01T18:30:59+00:00,92ed81d5b4c229343fc4928f7cbb6f14,soccer_england_league1,Huddersfield Town – Stevenage,Huddersfield Town,Stevenage,2026-12-01T19:45:00+00:00,h2h,1,,1.5,1.477,0.0153,0.0149,1.45,1150,1.487,0.0089,,,
 2026-12-01T18:30:59+00:00,5c43ff4dfe70b519055eabc226dfd804,soccer_england_league2,Newport County – Walsall,Newport County,Walsall,2026-12-01T19:45:00+00:00,h2h,2,,2.7,2.671,0.0110,0.0140,2.56,250,2.663,0.0140,,,
 2026-12-01T18:40:46+00:00,087f3b9ef4f372728e553efafc33441a,soccer_england_league1,Plymouth Argyle – Bromley FC,Plymouth Argyle,Bromley FC,2026-12-01T19:45:00+00:00,h2h,1,,1.42,1.384,0.0257,0.0264,1.36,2250,1.383,0.0264,,,
-2026-12-01T18:45:50+00:00,f1a55e4fb84064b507658b86ddd6c060,soccer_england_league1,Reading – Doncaster Rovers,Reading,Doncaster Rovers,2026-12-01T20:00:00+00:00,h2h,1,,1.47,1.436,0.0234,0.0232,1.41,1850,,,,,
+2026-12-01T18:45:50+00:00,f1a55e4fb84064b507658b86ddd6c060,soccer_england_league1,Reading – Doncaster Rovers,Reading,Doncaster Rovers,2026-12-01T20:00:00+00:00,h2h,1,,1.47,1.436,0.0234,0.0232,1.41,1850,1.437,0.0232,,,
