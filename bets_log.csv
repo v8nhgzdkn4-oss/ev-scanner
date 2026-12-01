@@ -65,3 +65,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-01T17:01:18+00:00,47fd46d5f947166bfc20b88c7971ce96,soccer_germany_liga3,TSG Hoffenheim II – 1. FC Saarbrücken,TSG Hoffenheim II,1. FC Saarbrücken,2026-12-06T15:30:00+00:00,h2h,1,,2.35,2.261,0.0394,0.0394,2.16,1100,,,,,
 2026-12-01T17:01:18+00:00,c392b1fa1b32963c5daf3a415a0dfc2a,soccer_italy_serie_a,AC Milan – Parma,AC Milan,Parma,2026-12-06T19:45:00+00:00,h2h,1,,1.27,1.236,0.0278,0.0282,1.22,2250,,,,,
 2026-12-01T17:10:43+00:00,d4e0073edfbe64ce16c4a910f502f4ae,soccer_spain_copa_del_rey,Reus FC Reddis – Real Racing Club de Santander,Reus FC Reddis,Real Racing Club de Santander,2026-12-01T18:00:00+00:00,h2h,1,,6.25,5.901,0.0591,0.0683,5.07,400,5.936,0.0529,,,
+2026-12-01T18:25:41+00:00,7d14ede30905b4e6aff56c82aa05a089,soccer_spain_copa_del_rey,Albacete – Las Palmas,Albacete,Las Palmas,2026-12-01T19:00:00+00:00,h2h,1,,2.08,2.057,0.0114,0.0063,1.99,400,,,,,
