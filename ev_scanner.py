@@ -31,7 +31,7 @@ MAX_STAKE_PCT      = 0.015    # max 1,5 % av bankrullen per spel
 STAKE_ROUND        = 50       # avrunda insats till närmaste 50 kr
 
 # EV-krav beroende på odds: (max_odds, min_ev)
-EV_TIERS           = [(2.50, 0.02), (5.00, 0.03), (999, 0.05)]
+EV_TIERS           = [(999, 0.01)]   # 1 % EV på alla odds
 MIN_EV_PIN         = 0.0      # och aldrig negativt mot Pinnacle ensam
 PIN_WEIGHT         = 0.70     # vikt för Pinnacle i fair-sannolikheten (resten Betfair)
 MAX_ODDS_AGE_MIN   = 15       # ignorera odds som inte uppdaterats på X minuter
