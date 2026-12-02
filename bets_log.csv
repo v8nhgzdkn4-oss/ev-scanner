@@ -97,4 +97,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-02T19:15:45+00:00,5f5235df01a384e23ff224101ff175e1,soccer_epl,Brentford – Arsenal,Brentford,Arsenal,2026-12-02T20:15:00+00:00,totals,Över 2.5,2.5,1.8,1.765,0.0198,0.0198,2.75 1.91/2.0,950,1.765,0.0198,,,
 2026-12-02T19:15:45+00:00,0c405290d0f977236962e55ba90c2c04,soccer_epl,Newcastle United – Manchester United,Newcastle United,Manchester United,2026-12-02T20:15:00+00:00,totals,Under 3.5,3.5,1.62,1.589,0.0196,0.0196,3.0 2.04/1.87,1200,1.589,0.0196,,,
 2026-12-02T19:15:45+00:00,b8a455b28ca30fd95640228161c7c5c5,soccer_spain_la_liga,Barcelona – Atlético Madrid,Barcelona,Atlético Madrid,2026-12-02T20:30:00+00:00,h2h,2,,7.0,6.680,0.0480,0.0593,6.17,300,6.608,0.0593,,,
-2026-12-02T19:20:55+00:00,777ebc1490eaabe58274592954cf54f7,soccer_spain_copa_del_rey,Arosa – Celta Vigo,Arosa,Celta Vigo,2026-12-02T20:00:00+00:00,h2h,1,,12.5,12.089,0.0340,0.0340,9.27,100,,,,,
+2026-12-02T19:20:55+00:00,777ebc1490eaabe58274592954cf54f7,soccer_spain_copa_del_rey,Arosa – Celta Vigo,Arosa,Celta Vigo,2026-12-02T20:00:00+00:00,h2h,1,,12.5,12.089,0.0340,0.0340,9.27,100,12.089,0.0340,,,
