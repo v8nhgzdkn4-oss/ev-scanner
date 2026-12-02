@@ -89,4 +89,5 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-02T18:05:37+00:00,805ea04b6c538478c1a650c599b25bbb,soccer_spain_copa_del_rey,Sabadell FC – Sporting Gijón,Sabadell FC,Sporting Gijón,2026-12-02T19:00:00+00:00,h2h,1,,2.23,2.179,0.0233,0.0241,2.09,700,2.189,0.0186,,,
 2026-12-02T18:15:47+00:00,836ad618789e171f7357649ce8e62b49,soccer_epl,Chelsea – Crystal Palace,Chelsea,Crystal Palace,2026-12-02T19:30:00+00:00,h2h,X,,4.8,4.663,0.0293,0.0177,4.5,300,4.540,0.0573,,,
 2026-12-02T18:15:47+00:00,9629fcc970336d106d144eaa25cec853,soccer_epl,Liverpool – Sunderland,Liverpool,Sunderland,2026-12-02T19:30:00+00:00,totals,Under 2.5,2.5,2.33,2.295,0.0154,0.0154,2.75 1.92/1.99,450,2.467,-0.0555,,,
-2026-12-02T18:31:12+00:00,5b8e0533cccb7d5a4ac1145a19f9cd46,soccer_spain_copa_del_rey,CD Eldense – Tenerife,CD Eldense,Tenerife,2026-12-02T19:00:00+00:00,totals,Över 2.5,2.5,2.4,2.367,0.0140,0.0140,2.25 1.98/1.88,350,,,,,
+2026-12-02T18:31:12+00:00,5b8e0533cccb7d5a4ac1145a19f9cd46,soccer_spain_copa_del_rey,CD Eldense – Tenerife,CD Eldense,Tenerife,2026-12-02T19:00:00+00:00,totals,Över 2.5,2.5,2.4,2.367,0.0140,0.0140,2.25 1.98/1.88,350,2.367,0.0140,,,
+2026-12-02T18:35:45+00:00,836ad618789e171f7357649ce8e62b49,soccer_epl,Chelsea – Crystal Palace,Chelsea,Crystal Palace,2026-12-02T19:30:00+00:00,h2h,2,,5.2,5.098,0.0201,0.0241,4.85,200,,,,,
