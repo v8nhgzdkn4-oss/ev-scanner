@@ -136,4 +136,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-04T18:50:47+00:00,ae879dadcd548f1a496b6751b4d85bff,soccer_spain_la_liga,Alavés – Espanyol,Alavés,Espanyol,2026-12-04T20:00:00+00:00,h2h,1,,2.02,1.970,0.0256,0.0276,1.93,950,1.943,0.0396,,,
 2026-12-04T18:55:42+00:00,bb7e0cbeb7030e0c954aa0aeb5d1e8ee,soccer_efl_champ,Sheffield United – West Ham United,Sheffield United,West Ham United,2026-12-04T20:00:00+00:00,h2h,1,,3.1,3.029,0.0236,0.0200,2.95,400,3.030,0.0231,,,
 2026-12-04T19:05:40+00:00,7a3763ed676aa657abff78f841bb851c,soccer_italy_serie_a,Bologna – AS Roma,Bologna,AS Roma,2026-12-04T19:45:00+00:00,h2h,1,,4.75,4.532,0.0481,0.0502,4.34,500,4.523,0.0502,,,
-2026-12-04T19:11:00+00:00,ae879dadcd548f1a496b6751b4d85bff,soccer_spain_la_liga,Alavés – Espanyol,Alavés,Espanyol,2026-12-04T20:00:00+00:00,h2h,2,,5.0,4.886,0.0234,0.0531,4.56,200,,,,,
+2026-12-04T19:11:00+00:00,ae879dadcd548f1a496b6751b4d85bff,soccer_spain_la_liga,Alavés – Espanyol,Alavés,Espanyol,2026-12-04T20:00:00+00:00,h2h,2,,5.0,4.886,0.0234,0.0531,4.56,200,4.748,0.0531,,,
