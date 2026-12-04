@@ -122,3 +122,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-04T07:01:18+00:00,e0e928315b7daa85f25d40219a120598,soccer_uefa_europa_league,Real Sociedad – Torreense,Real Sociedad,Torreense,2026-12-10T20:00:00+00:00,h2h,X,,8.0,6.884,0.1621,0.1621,5.87,850,6.884,0.1621,,,
 2026-12-04T07:01:18+00:00,6c9201a6b009c1ef18018ccbaf9c8e58,soccer_uefa_europa_league,Lech Poznań – Ferencváros TC,Lech Poznań,Ferencváros TC,2026-12-10T20:00:00+00:00,h2h,2,,2.7,2.596,0.0400,0.0371,2.5,900,2.604,0.0371,,,
 2026-12-04T07:01:18+00:00,53e8fe5cddc0274fa5b093aa1c31b239,soccer_uefa_europa_league,AC Milan – Sunderland,AC Milan,Sunderland,2026-12-10T20:00:00+00:00,h2h,1,,1.94,1.874,0.0351,0.0347,1.82,1400,1.875,0.0347,,,
+2026-12-04T12:31:18+00:00,45622786ca375d98de11e12e76769b21,soccer_saudi_arabia_pro_league,Al-Khaleej – Al-Ittihad,Al-Khaleej,Al-Ittihad,2026-12-04T12:55:00+00:00,h2h,1,,3.9,3.858,0.0110,0.0164,3.61,150,,,,,
