@@ -164,4 +164,5 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-05T14:01:10+00:00,162ee4e30427ab91ddbba7b08b7e62b5,soccer_spl,Aberdeen – Dundee United,Aberdeen,Dundee United,2026-12-05T15:00:00+00:00,h2h,2,,2.65,2.618,0.0123,0.0071,2.56,300,2.554,0.0375,,,
 2026-12-05T14:10:45+00:00,d9b748c2294aa4a1c25edef3545c3dc1,soccer_epl,Leeds United – Ipswich Town,Leeds United,Ipswich Town,2026-12-05T15:00:00+00:00,totals,Under 2.5,2.5,2.2,2.154,0.0215,0.0215,2.75 2.04/1.87,650,2.181,0.0085,,,
 2026-12-05T14:20:57+00:00,9fa1dc13a8e781cca9caa75ad5e94b4a,soccer_fa_cup,Port Vale – Leyton Orient,Port Vale,Leyton Orient,2026-12-05T15:00:00+00:00,h2h,1,,2.38,2.355,0.0106,0.0084,2.28,300,2.360,0.0084,,,
-2026-12-05T14:20:57+00:00,e7325acc7ac44d61344459f9eabd24d4,soccer_fa_cup,Wigan Athletic – Barnsley,Wigan Athletic,Barnsley,2026-12-05T15:00:00+00:00,h2h,2,,2.75,2.721,0.0105,0.0071,2.62,200,2.730,0.0071,,,
+2026-12-05T14:20:57+00:00,e7325acc7ac44d61344459f9eabd24d4,soccer_fa_cup,Wigan Athletic – Barnsley,Wigan Athletic,Barnsley,2026-12-05T15:00:00+00:00,h2h,2,,2.75,2.721,0.0105,0.0071,2.62,200,2.683,0.0248,,,
+2026-12-05T14:35:53+00:00,f71003c97567d6f4bac88e093018288f,soccer_fa_cup,Shrewsbury Town – Burton Albion,Shrewsbury Town,Burton Albion,2026-12-05T15:00:00+00:00,h2h,2,,3.15,3.107,0.0140,0.0281,2.93,250,,,,,
