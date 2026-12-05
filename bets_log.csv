@@ -189,4 +189,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-05T18:31:00+00:00,7d32e6e9bbd769e7d505467971c4d7ca,soccer_italy_serie_a,Napoli – Lecce,Napoli,Lecce,2026-12-05T19:45:00+00:00,totals,Över 3.5,3.5,2.25,2.203,0.0215,0.0215,3.25 1.92/1.99,650,2.526,-0.1094,,,
 2026-12-05T18:45:41+00:00,0914c4bf6d6a0d17ddd946b34b4e8912,soccer_epl,Brentford – Manchester City,Brentford,Manchester City,2026-12-05T20:00:00+00:00,h2h,1,,3.6,3.503,0.0277,0.0282,3.4,400,3.450,0.0436,,,
 2026-12-05T19:01:22+00:00,219b1f7a6a968c14cb9777d7b994cdb9,soccer_france_ligue_one,Strasbourg – Lorient,Strasbourg,Lorient,2026-12-05T19:45:00+00:00,h2h,1,,2.23,2.133,0.0452,0.0476,2.09,1400,2.120,0.0520,,,
-2026-12-05T19:15:46+00:00,ebe354c9e9e99226e30939d97baeca99,soccer_france_ligue_one,Paris FC – Le Mans FC,Paris FC,Le Mans FC,2026-12-05T19:45:00+00:00,h2h,1,,1.49,1.458,0.0218,0.0209,1.44,1650,,,,,
+2026-12-05T19:15:46+00:00,ebe354c9e9e99226e30939d97baeca99,soccer_france_ligue_one,Paris FC – Le Mans FC,Paris FC,Le Mans FC,2026-12-05T19:45:00+00:00,h2h,1,,1.49,1.458,0.0218,0.0209,1.44,1650,1.460,0.0209,,,
