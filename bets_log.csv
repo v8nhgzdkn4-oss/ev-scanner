@@ -150,5 +150,5 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-05T12:15:42+00:00,9db945fb9b6d02d00118e0556979887d,soccer_turkey_super_league,Amed SK – Alanyaspor,Amed SK,Alanyaspor,2026-12-05T13:00:00+00:00,h2h,2,,6.1,5.934,0.0280,0.0435,5.48,200,5.872,0.0388,,,
 2026-12-05T12:20:46+00:00,970dc7eb2831c85aeb9150785deffc39,soccer_germany_liga3,SV Meppen – Rot-Weiss Essen,SV Meppen,Rot-Weiss Essen,2026-12-05T13:00:00+00:00,h2h,2,,1.8,1.764,0.0203,0.0234,1.71,950,1.800,-0.0002,,,
 2026-12-05T13:15:42+00:00,5089643216359c9456d425930e6c57d9,soccer_germany_bundesliga,Augsburg – 1. FC Köln,Augsburg,1. FC Köln,2026-12-05T14:30:00+00:00,h2h,X,,4.2,4.108,0.0223,0.0234,3.96,250,4.104,0.0234,,,
-2026-12-05T13:25:38+00:00,a57d8cacc423d2a63545b240790dcdba,soccer_italy_serie_a,Monza – Como,Monza,Como,2026-12-05T14:00:00+00:00,totals,Under 3.5,3.5,1.66,1.641,0.0117,0.0117,3.0 1.94/1.96,650,,,,,
-2026-12-05T13:25:38+00:00,cd71180a378c01105112f52d2764b922,soccer_germany_bundesliga,RB Leipzig – FSV Mainz 05,RB Leipzig,FSV Mainz 05,2026-12-05T14:30:00+00:00,h2h,2,,5.4,4.876,0.1075,0.0943,4.7,900,,,,,
+2026-12-05T13:25:38+00:00,a57d8cacc423d2a63545b240790dcdba,soccer_italy_serie_a,Monza – Como,Monza,Como,2026-12-05T14:00:00+00:00,totals,Under 3.5,3.5,1.66,1.641,0.0117,0.0117,3.0 1.94/1.96,650,1.641,0.0117,,,
+2026-12-05T13:25:38+00:00,cd71180a378c01105112f52d2764b922,soccer_germany_bundesliga,RB Leipzig – FSV Mainz 05,RB Leipzig,FSV Mainz 05,2026-12-05T14:30:00+00:00,h2h,2,,5.4,4.876,0.1075,0.0943,4.7,900,4.935,0.0943,,,
