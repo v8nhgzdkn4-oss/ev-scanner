@@ -184,3 +184,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-05T17:01:13+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,soccer_epl,Liverpool – Leeds United,Liverpool,Leeds United,2026-12-12T15:00:00+00:00,h2h,2,,4.75,4.435,0.0711,0.0794,4.11,700,,,,,
 2026-12-05T17:01:13+00:00,33b1a483f6d1307378c49c5c08497135,soccer_belgium_first_div,KV Kortrijk – Lommel SK,KV Kortrijk,Lommel SK,2026-12-12T15:00:00+00:00,h2h,1,,2.28,2.195,0.0389,0.0389,2.12,1150,,,,,
 2026-12-05T17:01:13+00:00,8355d2b362515c39c6512b7ae68a9ee1,soccer_france_ligue_one,Paris Saint Germain – Paris FC,Paris Saint Germain,Paris FC,2026-12-12T16:15:00+00:00,h2h,2,,6.25,5.318,0.1753,0.1705,4.87,1250,,,,,
+2026-12-05T18:10:52+00:00,ca0783557ab1f5c3f6a837bb731cd6d0,soccer_poland_ekstraklasa,GKS Katowice – Legia Warszawa,GKS Katowice,Legia Warszawa,2026-12-05T19:15:00+00:00,h2h,2,,2.55,2.521,0.0116,0.0135,2.44,300,,,,,
