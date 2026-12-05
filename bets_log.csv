@@ -143,3 +143,5 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-05T07:01:13+00:00,7d32e6e9bbd769e7d505467971c4d7ca,soccer_italy_serie_a,Napoli – Lecce,Napoli,Lecce,2026-12-05T19:45:00+00:00,h2h,2,,10.0,9.294,0.0760,0.0789,8.39,300,,,,,
 2026-12-05T07:01:13+00:00,791f49b8897864f4d083046534acf4c8,soccer_belgium_first_div,Genk – Leuven,Genk,Leuven,2026-12-11T19:45:00+00:00,totals,Över 3.5,3.5,2.55,2.324,0.0971,0.0971,3.25 1.98/1.86,2250,,,,,
 2026-12-05T07:01:13+00:00,04006bf5491b1c28063fcc8f2dfeda90,soccer_france_ligue_one,Auxerre – Toulouse,Auxerre,Toulouse,2026-12-11T19:45:00+00:00,h2h,2,,2.05,1.939,0.0574,0.0574,1.88,2050,,,,,
+2026-12-05T11:25:37+00:00,04d179c8e39e54b01cb2a4477a92b5f5,soccer_epl,Chelsea – Liverpool,Chelsea,Liverpool,2026-12-05T12:30:00+00:00,h2h,1,,3.9,3.736,0.0438,0.0550,3.58,550,,,,,
+2026-12-05T11:25:37+00:00,04d179c8e39e54b01cb2a4477a92b5f5,soccer_epl,Chelsea – Liverpool,Chelsea,Liverpool,2026-12-05T12:30:00+00:00,h2h,X,,4.1,3.991,0.0274,0.0267,3.86,350,,,,,
