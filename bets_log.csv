@@ -160,4 +160,5 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-05T13:45:55+00:00,d9b748c2294aa4a1c25edef3545c3dc1,soccer_epl,Leeds United – Ipswich Town,Leeds United,Ipswich Town,2026-12-05T15:00:00+00:00,h2h,2,,8.0,7.552,0.0593,0.0694,6.96,300,7.574,0.0563,,,
 2026-12-05T13:45:55+00:00,88d35821624d281c227d9e8d6aa4e2b8,soccer_epl,Bournemouth – Hull City,Bournemouth,Hull City,2026-12-05T15:00:00+00:00,totals,Under 2.5,2.5,2.33,2.252,0.0347,0.0347,2.75 1.95/1.95,1000,2.264,0.0291,,,
 2026-12-05T13:45:55+00:00,4fe42abedc03cbb553ba2ed8d9983b29,soccer_efl_champ,Norwich City – Wrexham AFC,Norwich City,Wrexham AFC,2026-12-05T15:00:00+00:00,totals,Under 2.5,2.5,2.05,2.027,0.0113,0.0113,2.5 1.92/1.97,400,2.027,0.0113,,,
-2026-12-05T13:55:38+00:00,08bc048e18105e5b3e41fae5d67a0500,soccer_germany_bundesliga,Union Berlin – Hamburger SV,Union Berlin,Hamburger SV,2026-12-05T14:30:00+00:00,h2h,1,,2.55,2.456,0.0382,0.0409,2.4,900,,,,,
+2026-12-05T13:55:38+00:00,08bc048e18105e5b3e41fae5d67a0500,soccer_germany_bundesliga,Union Berlin – Hamburger SV,Union Berlin,Hamburger SV,2026-12-05T14:30:00+00:00,h2h,1,,2.55,2.456,0.0382,0.0409,2.4,900,2.450,0.0409,,,
+2026-12-05T14:01:10+00:00,162ee4e30427ab91ddbba7b08b7e62b5,soccer_spl,Aberdeen – Dundee United,Aberdeen,Dundee United,2026-12-05T15:00:00+00:00,h2h,2,,2.65,2.618,0.0123,0.0071,2.56,300,,,,,
