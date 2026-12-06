@@ -216,4 +216,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-06T13:01:10+00:00,b8725d38e30dcd0b3f19e689a65387d9,soccer_epl,Everton – Fulham,Everton,Fulham,2026-12-06T14:00:00+00:00,h2h,1,,2.38,2.340,0.0173,0.0184,2.29,450,2.364,0.0068,,,
 2026-12-06T13:15:42+00:00,e6ead961d2200d2a81bb31c2e3e4b09b,soccer_epl,Newcastle United – Sunderland,Newcastle United,Sunderland,2026-12-06T14:00:00+00:00,totals,Under 2.5,2.5,1.87,1.849,0.0114,0.0114,2.5 2.12/1.81,500,1.849,0.0114,,,
 2026-12-06T13:15:42+00:00,cd4d6b19f7f06ffc538fbbb6984fb4c4,soccer_germany_bundesliga,FC Schalke 04 – Borussia Dortmund,FC Schalke 04,Borussia Dortmund,2026-12-06T14:30:00+00:00,h2h,1,,5.6,5.498,0.0185,0.0301,5.16,150,5.416,0.0339,,,
-2026-12-06T13:20:39+00:00,7b643abf36a551631acaae1f1a8e01f6,soccer_italy_serie_a,Lazio – Atalanta BC,Lazio,Atalanta BC,2026-12-06T14:00:00+00:00,h2h,2,,4.1,4.025,0.0185,0.0187,3.89,200,,,,,
+2026-12-06T13:20:39+00:00,7b643abf36a551631acaae1f1a8e01f6,soccer_italy_serie_a,Lazio – Atalanta BC,Lazio,Atalanta BC,2026-12-06T14:00:00+00:00,h2h,2,,4.1,4.025,0.0185,0.0187,3.89,200,4.025,0.0187,,,
