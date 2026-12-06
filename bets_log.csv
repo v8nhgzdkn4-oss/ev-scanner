@@ -190,7 +190,7 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-05T18:45:41+00:00,0914c4bf6d6a0d17ddd946b34b4e8912,soccer_epl,Brentford – Manchester City,Brentford,Manchester City,2026-12-05T20:00:00+00:00,h2h,1,,3.6,3.503,0.0277,0.0282,3.4,400,3.523,0.0218,1-1,L,-400
 2026-12-05T19:01:22+00:00,219b1f7a6a968c14cb9777d7b994cdb9,soccer_france_ligue_one,Strasbourg – Lorient,Strasbourg,Lorient,2026-12-05T19:45:00+00:00,h2h,1,,2.23,2.133,0.0452,0.0476,2.09,1400,2.120,0.0520,0-2,L,-1400
 2026-12-05T19:15:46+00:00,ebe354c9e9e99226e30939d97baeca99,soccer_france_ligue_one,Paris FC – Le Mans FC,Paris FC,Le Mans FC,2026-12-05T19:45:00+00:00,h2h,1,,1.49,1.458,0.0218,0.0209,1.44,1650,1.460,0.0209,0-0,L,-1650
-2026-12-06T07:01:11+00:00,388c70bbc3bc49af4a2245b4caebd730,soccer_italy_serie_a,Genoa – Torino,Genoa,Torino,2026-12-06T11:30:00+00:00,h2h,X,,3.35,3.201,0.0466,0.0497,3.09,750,3.176,0.0546,,,
+2026-12-06T07:01:11+00:00,388c70bbc3bc49af4a2245b4caebd730,soccer_italy_serie_a,Genoa – Torino,Genoa,Torino,2026-12-06T11:30:00+00:00,h2h,X,,3.35,3.201,0.0466,0.0497,3.09,750,3.195,0.0484,,,
 2026-12-06T07:01:11+00:00,59e9722830fbf906910c1526eddf110c,soccer_spain_la_liga,Athletic Bilbao – Real Madrid,Athletic Bilbao,Real Madrid,2026-12-06T15:15:00+00:00,h2h,1,,6.0,5.710,0.0508,0.0539,5.36,400,,,,,
 2026-12-06T07:01:11+00:00,12aa2cd1113967f2437ae258f8bf5700,soccer_spain_segunda_division,AD Ceuta FC – Albacete,AD Ceuta FC,Albacete,2026-12-06T17:30:00+00:00,h2h,1,,2.85,2.716,0.0493,0.0586,2.62,1000,,,,,
 2026-12-06T07:01:11+00:00,c392b1fa1b32963c5daf3a415a0dfc2a,soccer_italy_serie_a,AC Milan – Parma,AC Milan,Parma,2026-12-06T19:45:00+00:00,h2h,2,,15.0,14.061,0.0668,0.0756,11.84,200,,,,,
