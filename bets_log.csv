@@ -224,4 +224,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-06T15:35:37+00:00,a1b1684ab8d51cc6692d6337106459ce,soccer_germany_bundesliga,Elversberg – VfB Stuttgart,Elversberg,VfB Stuttgart,2026-12-06T16:30:00+00:00,h2h,X,,4.3,4.229,0.0168,0.0187,4.07,200,4.150,0.0361,,,
 2026-12-06T15:45:45+00:00,2ae644f50015ee0c60e8b85571dfbbbc,soccer_italy_serie_b,Hellas Verona – Palermo,Hellas Verona,Palermo,2026-12-06T16:15:00+00:00,h2h,X,,3.45,3.415,0.0104,0.0163,3.28,150,3.395,0.0163,,,
 2026-12-06T15:50:47+00:00,cd691e8b28d5b604d02299341205b52c,soccer_epl,Tottenham Hotspur – Arsenal,Tottenham Hotspur,Arsenal,2026-12-06T16:30:00+00:00,h2h,1,,4.6,4.504,0.0213,0.0243,4.31,200,4.522,0.0172,,,
-2026-12-06T16:15:42+00:00,93deed2cc6f80d75270abbb13437c51c,soccer_spain_la_liga,Getafe – Valencia,Getafe,Valencia,2026-12-06T17:30:00+00:00,h2h,X,,3.05,2.987,0.0211,0.0204,2.92,400,,,,,
+2026-12-06T16:15:42+00:00,93deed2cc6f80d75270abbb13437c51c,soccer_spain_la_liga,Getafe – Valencia,Getafe,Valencia,2026-12-06T17:30:00+00:00,h2h,X,,3.05,2.987,0.0211,0.0204,2.92,400,2.989,0.0204,,,
