@@ -263,3 +263,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-07T17:01:19+00:00,560832ee5c67bfbbf4142b911f5023f4,soccer_england_league2,Bristol Rovers – Accrington Stanley,Bristol Rovers,Accrington Stanley,2026-12-12T15:00:00+00:00,h2h,2,,4.6,4.014,0.1461,0.1461,3.69,1500,,,,,
 2026-12-07T17:01:19+00:00,3403ebd7d24ba00a0205b0cca08611cf,soccer_france_ligue_one,Lorient – Lille,Lorient,Lille,2026-12-13T14:00:00+00:00,h2h,1,,3.3,3.163,0.0434,0.0386,3.08,700,,,,,
 2026-12-07T17:01:19+00:00,3d8e4e5f6b6a90c79e1e86e54903c972,soccer_netherlands_eredivisie,AZ Alkmaar – NEC Nijmegen,AZ Alkmaar,NEC Nijmegen,2026-12-13T15:45:00+00:00,h2h,2,,5.2,4.901,0.0610,0.0610,4.51,550,,,,,
+2026-12-07T17:05:38+00:00,b179b898dfd55412a2e75dfe42752adc,soccer_italy_serie_a,Venezia – Sassuolo,Venezia,Sassuolo,2026-12-07T17:30:00+00:00,h2h,1,,2.38,2.354,0.0110,0.0149,2.3,300,,,,,
