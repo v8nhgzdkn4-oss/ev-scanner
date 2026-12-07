@@ -258,4 +258,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-07T12:01:13+00:00,3baadc83020fffc88db62884a1069b73,soccer_germany_bundesliga,1. FC Köln – RB Leipzig,1. FC Köln,RB Leipzig,2026-12-12T14:30:00+00:00,h2h,1,,4.1,3.758,0.0910,0.0844,3.63,1100,,,,,
 2026-12-07T12:01:13+00:00,86f732609723b7b8d7aceda97a57073f,soccer_germany_bundesliga,VfB Stuttgart – Union Berlin,VfB Stuttgart,Union Berlin,2026-12-12T14:30:00+00:00,totals,Under 3.5,3.5,2.04,1.943,0.0501,0.0501,3.5 2.0/1.89,1800,,,,,
 2026-12-07T12:01:13+00:00,95b2d56301ee4e365a9b5f96542a9c80,soccer_netherlands_eredivisie,FC Zwolle – Excelsior,FC Zwolle,Excelsior,2026-12-12T20:00:00+00:00,h2h,1,,2.5,2.419,0.0337,0.0337,2.33,850,,,,,
-2026-12-07T14:25:32+00:00,102c3c9356ec9be6892ac45b6bf1dd84,soccer_spain_segunda_division,Burgos CF – Cádiz CF,Burgos CF,Cádiz CF,2026-12-07T15:15:00+00:00,h2h,2,,4.4,4.349,0.0118,0.0282,4.1,150,,,,,
+2026-12-07T14:25:32+00:00,102c3c9356ec9be6892ac45b6bf1dd84,soccer_spain_segunda_division,Burgos CF – Cádiz CF,Burgos CF,Cádiz CF,2026-12-07T15:15:00+00:00,h2h,2,,4.4,4.349,0.0118,0.0282,4.1,150,4.373,0.0062,,,
