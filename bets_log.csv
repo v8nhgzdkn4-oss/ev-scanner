@@ -264,5 +264,5 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-07T17:01:19+00:00,3403ebd7d24ba00a0205b0cca08611cf,soccer_france_ligue_one,Lorient – Lille,Lorient,Lille,2026-12-13T14:00:00+00:00,h2h,1,,3.3,3.163,0.0434,0.0386,3.08,700,,,,,
 2026-12-07T17:01:19+00:00,3d8e4e5f6b6a90c79e1e86e54903c972,soccer_netherlands_eredivisie,AZ Alkmaar – NEC Nijmegen,AZ Alkmaar,NEC Nijmegen,2026-12-13T15:45:00+00:00,h2h,2,,5.2,4.901,0.0610,0.0610,4.51,550,,,,,
 2026-12-07T17:05:38+00:00,b179b898dfd55412a2e75dfe42752adc,soccer_italy_serie_a,Venezia – Sassuolo,Venezia,Sassuolo,2026-12-07T17:30:00+00:00,h2h,1,,2.38,2.354,0.0110,0.0149,2.3,300,,,,,
-2026-12-07T19:01:24+00:00,dce7c3c907eb304c1884dc9f87ecda2f,soccer_spain_la_liga,Sevilla – Málaga,Sevilla,Málaga,2026-12-07T20:00:00+00:00,h2h,2,,8.5,8.286,0.0258,0.0401,7.61,150,8.172,0.0401,,,
-2026-12-07T19:10:47+00:00,dce7c3c907eb304c1884dc9f87ecda2f,soccer_spain_la_liga,Sevilla – Málaga,Sevilla,Málaga,2026-12-07T20:00:00+00:00,h2h,X,,4.9,4.850,0.0102,0.0119,4.59,100,,,,,
+2026-12-07T19:01:24+00:00,dce7c3c907eb304c1884dc9f87ecda2f,soccer_spain_la_liga,Sevilla – Málaga,Sevilla,Málaga,2026-12-07T20:00:00+00:00,h2h,2,,8.5,8.286,0.0258,0.0401,7.61,150,8.017,0.0602,,,
+2026-12-07T19:10:47+00:00,dce7c3c907eb304c1884dc9f87ecda2f,soccer_spain_la_liga,Sevilla – Málaga,Sevilla,Málaga,2026-12-07T20:00:00+00:00,h2h,X,,4.9,4.850,0.0102,0.0119,4.59,100,5.006,-0.0212,,,
