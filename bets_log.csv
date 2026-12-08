@@ -269,3 +269,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-08T12:01:16+00:00,2e5ea90c709ce99730ba75eede871274,soccer_uefa_europa_league,Marseille – Celta Vigo,Marseille,Celta Vigo,2026-12-10T17:45:00+00:00,h2h,1,,2.5,2.424,0.0312,0.0345,2.36,800,,,,,
 2026-12-08T12:01:16+00:00,41c7087b2fc732932a7f4fb1fbe9c949,soccer_uefa_europa_league,Lyon – Union Saint-Gilloise,Lyon,Union Saint-Gilloise,2026-12-10T20:00:00+00:00,h2h,X,,3.85,3.696,0.0416,0.0448,3.48,550,,,,,
 2026-12-08T12:01:16+00:00,937d5d2a271843f9e36240ad5adde19d,soccer_france_ligue_one,Angers – Strasbourg,Angers,Strasbourg,2026-12-12T19:45:00+00:00,h2h,1,,4.4,4.143,0.0620,0.0609,3.98,700,,,,,
+2026-12-08T13:31:02+00:00,5b4e1e4f77c3839a764c7143d4b87b00,soccer_italy_serie_b,Carrarese – Pisa,Carrarese,Pisa,2026-12-08T14:00:00+00:00,h2h,X,,3.25,3.216,0.0105,0.0063,3.13,200,,,,,
