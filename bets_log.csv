@@ -274,3 +274,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-08T16:45:46+00:00,85c1782488b30523109ebc391efbd6b0,soccer_uefa_champs_league,Viking FK – Feyenoord,Viking FK,Feyenoord,2026-12-08T17:45:00+00:00,totals,Under 3.5,3.5,2.04,2.000,0.0200,0.0200,3.5 1.95/1.95,700,1.974,0.0335,,,
 2026-12-08T16:45:46+00:00,0e4ac9baa85b97d437b08b2f6a66e633,soccer_uefa_champs_league,Villarreal – Sabah FK,Villarreal,Sabah FK,2026-12-08T17:45:00+00:00,h2h,X,,9.0,8.839,0.0182,0.0179,8.0,100,8.842,0.0179,,,
 2026-12-08T17:01:19+00:00,801891db3ea7475f18fd0a6454759397,soccer_epl,Fulham – Brentford,Fulham,Brentford,2026-12-12T15:00:00+00:00,h2h,2,,2.45,2.377,0.0309,0.0310,2.32,800,,,,,
+2026-12-08T17:05:37+00:00,0e4ac9baa85b97d437b08b2f6a66e633,soccer_uefa_champs_league,Villarreal – Sabah FK,Villarreal,Sabah FK,2026-12-08T17:45:00+00:00,h2h,1,,1.24,1.219,0.0173,0.0154,1.21,2250,,,,,
