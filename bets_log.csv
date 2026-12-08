@@ -270,3 +270,6 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-08T12:01:16+00:00,41c7087b2fc732932a7f4fb1fbe9c949,soccer_uefa_europa_league,Lyon – Union Saint-Gilloise,Lyon,Union Saint-Gilloise,2026-12-10T20:00:00+00:00,h2h,X,,3.85,3.696,0.0416,0.0448,3.48,550,,,,,
 2026-12-08T12:01:16+00:00,937d5d2a271843f9e36240ad5adde19d,soccer_france_ligue_one,Angers – Strasbourg,Angers,Strasbourg,2026-12-12T19:45:00+00:00,h2h,1,,4.4,4.143,0.0620,0.0609,3.98,700,,,,,
 2026-12-08T13:31:02+00:00,5b4e1e4f77c3839a764c7143d4b87b00,soccer_italy_serie_b,Carrarese – Pisa,Carrarese,Pisa,2026-12-08T14:00:00+00:00,h2h,X,,3.25,3.216,0.0105,0.0063,3.13,200,3.304,-0.0164,,,
+2026-12-08T16:45:46+00:00,0e4ac9baa85b97d437b08b2f6a66e633,soccer_uefa_champs_league,Villarreal – Sabah FK,Villarreal,Sabah FK,2026-12-08T17:45:00+00:00,h2h,2,,15.0,14.634,0.0250,0.0199,13.0,50,,,,,
+2026-12-08T16:45:46+00:00,85c1782488b30523109ebc391efbd6b0,soccer_uefa_champs_league,Viking FK – Feyenoord,Viking FK,Feyenoord,2026-12-08T17:45:00+00:00,totals,Under 3.5,3.5,2.04,2.000,0.0200,0.0200,3.5 1.95/1.95,700,,,,,
+2026-12-08T16:45:46+00:00,0e4ac9baa85b97d437b08b2f6a66e633,soccer_uefa_champs_league,Villarreal – Sabah FK,Villarreal,Sabah FK,2026-12-08T17:45:00+00:00,h2h,X,,9.0,8.839,0.0182,0.0179,8.0,100,,,,,
