@@ -275,3 +275,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-08T16:45:46+00:00,0e4ac9baa85b97d437b08b2f6a66e633,soccer_uefa_champs_league,Villarreal – Sabah FK,Villarreal,Sabah FK,2026-12-08T17:45:00+00:00,h2h,X,,9.0,8.839,0.0182,0.0179,8.0,100,8.842,0.0179,,,
 2026-12-08T17:01:19+00:00,801891db3ea7475f18fd0a6454759397,soccer_epl,Fulham – Brentford,Fulham,Brentford,2026-12-12T15:00:00+00:00,h2h,2,,2.45,2.377,0.0309,0.0310,2.32,800,,,,,
 2026-12-08T17:05:37+00:00,0e4ac9baa85b97d437b08b2f6a66e633,soccer_uefa_champs_league,Villarreal – Sabah FK,Villarreal,Sabah FK,2026-12-08T17:45:00+00:00,h2h,1,,1.24,1.219,0.0173,0.0154,1.21,2250,1.221,0.0154,,,
+2026-12-08T17:45:48+00:00,c864cc38ea603d8823b22046dbe99870,soccer_italy_serie_b,Sampdoria – Modena,Sampdoria,Modena,2026-12-08T18:30:00+00:00,h2h,X,,3.25,3.211,0.0122,0.0059,3.12,200,,,,,
