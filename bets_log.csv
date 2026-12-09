@@ -291,4 +291,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-09T12:01:17+00:00,8905149fcbbe7b0fe6a708ea21e34f91,soccer_germany_bundesliga2,Greuther Fürth – VfL Wolfsburg,Greuther Fürth,VfL Wolfsburg,2026-12-13T12:30:00+00:00,h2h,1,,4.0,3.805,0.0514,0.0514,3.59,650,,,,,
 2026-12-09T12:01:17+00:00,df7807df6be2c01cc46b590122c1cd7c,soccer_epl,Coventry City – Aston Villa,Coventry City,Aston Villa,2026-12-13T16:30:00+00:00,h2h,X,,3.95,3.673,0.0755,0.0926,3.48,950,,,,,
 2026-12-09T12:01:17+00:00,8d9df539be577e09b30caf4c40cf429b,soccer_turkey_super_league,Gazişehir Gaziantep – Besiktas JK,Gazişehir Gaziantep,Besiktas JK,2026-12-14T17:00:00+00:00,h2h,1,,6.4,5.915,0.0819,0.0819,5.36,550,,,,,
-2026-12-09T16:40:46+00:00,8742d72bd33f03a724809542a766f7d4,soccer_uefa_champs_league,Real Betis – Como,Real Betis,Como,2026-12-09T17:45:00+00:00,totals,Under 3.5,3.5,1.67,1.644,0.0160,0.0160,3.0 1.93/1.96,900,,,,,
+2026-12-09T16:40:46+00:00,8742d72bd33f03a724809542a766f7d4,soccer_uefa_champs_league,Real Betis – Como,Real Betis,Como,2026-12-09T17:45:00+00:00,totals,Under 3.5,3.5,1.67,1.644,0.0160,0.0160,3.0 1.93/1.96,900,1.644,0.0160,,,
