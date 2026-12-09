@@ -307,3 +307,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-09T19:05:39+00:00,1acb765b628f5ee04071df556d5fe842,soccer_uefa_champs_league,LASK – Fenerbahce,LASK,Fenerbahce,2026-12-09T20:00:00+00:00,h2h,X,,4.0,3.958,0.0107,0.0067,3.85,150,4.012,-0.0031,,,
 2026-12-09T19:11:01+00:00,1acb765b628f5ee04071df556d5fe842,soccer_uefa_champs_league,LASK – Fenerbahce,LASK,Fenerbahce,2026-12-09T20:00:00+00:00,h2h,2,,2.35,2.296,0.0236,0.0298,2.24,650,2.240,0.0492,,,
 2026-12-09T19:20:42+00:00,a0b196dc9126e2ff5b24e07f0b7cbad1,soccer_uefa_champs_league,RC Lens – Bodø/Glimt,RC Lens,Bodø/Glimt,2026-12-09T20:00:00+00:00,h2h,2,,2.95,2.887,0.0219,0.0258,2.8,400,2.854,0.0335,,,
+2026-12-09T19:35:42+00:00,6ddce5902e5c5ac846dabd4f66559755,soccer_spain_segunda_division,Andorra CF – Mallorca,Andorra CF,Mallorca,2026-12-09T20:00:00+00:00,h2h,1,,2.48,2.448,0.0130,0.0038,2.41,350,,,,,
