@@ -318,3 +318,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-10T16:31:02+00:00,29b7977e60b22e9a6f53559a55d5c4e9,soccer_uefa_europa_league,AZ Alkmaar – SK Sturm Graz,AZ Alkmaar,SK Sturm Graz,2026-12-10T17:45:00+00:00,h2h,2,,7.0,6.783,0.0321,0.0390,6.25,200,6.737,0.0390,,,
 2026-12-10T16:31:02+00:00,8db8757f07e81f9737b3023f4f23a6c7,soccer_uefa_europa_league,Rennes – Dinamo Zagreb,Rennes,Dinamo Zagreb,2026-12-10T17:45:00+00:00,totals,Över 3.5,3.5,2.3,2.245,0.0246,0.0246,3.25 1.94/1.94,700,2.245,0.0246,,,
 2026-12-10T16:31:02+00:00,2e5ea90c709ce99730ba75eede871274,soccer_uefa_europa_league,Marseille – Celta Vigo,Marseille,Celta Vigo,2026-12-10T17:45:00+00:00,h2h,2,,3.3,3.248,0.0160,0.0111,3.16,250,3.264,0.0111,,,
+2026-12-10T16:40:48+00:00,62756acb4634f1b47e135cca1ca7f96e,soccer_uefa_europa_league,Anderlecht – TSG Hoffenheim,Anderlecht,TSG Hoffenheim,2026-12-10T17:45:00+00:00,h2h,1,,2.88,2.817,0.0225,0.0579,2.65,450,,,,,
