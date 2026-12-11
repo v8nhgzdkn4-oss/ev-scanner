@@ -346,4 +346,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-11T18:35:31+00:00,55ccb51925e82210374d3489c0ff7685,soccer_france_ligue_two,Stade Lavallois – USL Dunkerque,Stade Lavallois,USL Dunkerque,2026-12-11T19:00:00+00:00,totals,Under 2.5,2.5,1.96,1.937,0.0117,0.0117,2.5 2.0/1.88,450,,,,,
 2026-12-11T19:01:18+00:00,47bfe91f9fbf172b58a05ba2416f2f32,soccer_spain_la_liga,Elche CF – Sevilla,Elche CF,Sevilla,2026-12-11T20:00:00+00:00,h2h,1,,4.4,4.355,0.0104,0.0156,4.18,100,4.349,0.0118,,,
 2026-12-11T19:05:34+00:00,1b63a3566be0565c98f62582f98a34e3,soccer_italy_serie_a,Udinese – Frosinone,Udinese,Frosinone,2026-12-11T19:45:00+00:00,h2h,X,,3.8,3.730,0.0189,0.0173,3.62,250,3.714,0.0231,,,
-2026-12-11T19:10:56+00:00,04006bf5491b1c28063fcc8f2dfeda90,soccer_france_ligue_one,Auxerre – Toulouse,Auxerre,Toulouse,2026-12-11T19:45:00+00:00,h2h,X,,3.85,3.779,0.0187,0.0124,3.68,250,,,,,
+2026-12-11T19:10:56+00:00,04006bf5491b1c28063fcc8f2dfeda90,soccer_france_ligue_one,Auxerre – Toulouse,Auxerre,Toulouse,2026-12-11T19:45:00+00:00,h2h,X,,3.85,3.779,0.0187,0.0124,3.68,250,3.803,0.0124,,,
