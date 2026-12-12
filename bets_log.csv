@@ -388,4 +388,5 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-12T17:01:14+00:00,89ba6600a4435ce9f3105249d817181f,soccer_germany_bundesliga,Augsburg – SC Paderborn,Augsburg,SC Paderborn,2026-12-19T14:30:00+00:00,h2h,1,,1.83,1.762,0.0386,0.0391,1.71,1750,,,,,
 2026-12-12T17:01:14+00:00,91ca811407fc5b82208b43efda901a3d,soccer_spl,Dundee United – Kilmarnock,Dundee United,Kilmarnock,2026-12-19T15:00:00+00:00,h2h,2,,4.25,3.888,0.0932,0.0932,3.64,1100,,,,,
 2026-12-12T17:01:14+00:00,1bf9dbe4e180ab785b3cde64bf93ee53,soccer_england_league1,Bromley FC – Bradford City,Bromley FC,Bradford City,2026-12-19T15:00:00+00:00,h2h,2,,1.73,1.671,0.0353,0.0353,1.62,1800,,,,,
-2026-12-12T17:30:53+00:00,76397f03d5ea94a6aec06a4f2979d6af,soccer_italy_serie_b,Sampdoria – Vicenza,Sampdoria,Vicenza,2026-12-12T18:30:00+00:00,h2h,1,,1.75,1.727,0.0132,0.0159,1.69,650,,,,,
+2026-12-12T17:30:53+00:00,76397f03d5ea94a6aec06a4f2979d6af,soccer_italy_serie_b,Sampdoria – Vicenza,Sampdoria,Vicenza,2026-12-12T18:30:00+00:00,h2h,1,,1.75,1.727,0.0132,0.0159,1.69,650,1.723,0.0159,,,
+2026-12-12T17:35:32+00:00,76397f03d5ea94a6aec06a4f2979d6af,soccer_italy_serie_b,Sampdoria – Vicenza,Sampdoria,Vicenza,2026-12-12T18:30:00+00:00,totals,Under 2.5,2.5,1.88,1.858,0.0118,0.0118,2.25 1.84/2.06,500,,,,,
