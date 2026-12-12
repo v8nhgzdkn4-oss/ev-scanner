@@ -405,4 +405,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-12T19:20:39+00:00,a8e014bd2e0d084e5f8aacd32f7e046f,soccer_france_ligue_one,Brest – Troyes,Brest,Troyes,2026-12-12T19:45:00+00:00,h2h,2,,4.4,4.293,0.0248,0.0303,4.13,250,,,,,
 2026-12-12T19:20:39+00:00,3a0779ac46ba3e73bb7dda80861e555d,soccer_france_ligue_one,Le Havre – Le Mans FC,Le Havre,Le Mans FC,2026-12-12T19:45:00+00:00,totals,Under 2.5,2.5,1.88,1.849,0.0168,0.0168,2.5 2.12/1.81,700,,,,,
 2026-12-12T19:20:39+00:00,a8e014bd2e0d084e5f8aacd32f7e046f,soccer_france_ligue_one,Brest – Troyes,Brest,Troyes,2026-12-12T19:45:00+00:00,h2h,X,,3.95,3.905,0.0116,0.0100,3.79,150,,,,,
-2026-12-12T20:45:46+00:00,147f01f5b911230db8dc197710a9e73e,soccer_argentina_primera_division,Rosario Central – River Plate,Rosario Central,River Plate,2026-12-12T22:00:00+00:00,h2h,2,,2.2,2.174,0.0119,0.0049,2.14,350,2.146,0.0249,,,
+2026-12-12T20:45:46+00:00,147f01f5b911230db8dc197710a9e73e,soccer_argentina_primera_division,Rosario Central – River Plate,Rosario Central,River Plate,2026-12-12T22:00:00+00:00,h2h,2,,2.2,2.174,0.0119,0.0049,2.14,350,2.137,0.0296,,,
