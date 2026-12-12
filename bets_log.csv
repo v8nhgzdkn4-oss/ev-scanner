@@ -393,4 +393,5 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-12T18:30:58+00:00,3a0779ac46ba3e73bb7dda80861e555d,soccer_france_ligue_one,Le Havre – Le Mans FC,Le Havre,Le Mans FC,2026-12-12T19:45:00+00:00,h2h,X,,3.5,3.418,0.0239,0.0289,3.31,350,3.402,0.0289,,,
 2026-12-12T18:30:58+00:00,a8e014bd2e0d084e5f8aacd32f7e046f,soccer_france_ligue_one,Brest – Troyes,Brest,Troyes,2026-12-12T19:45:00+00:00,totals,Över 2.5,2.5,1.81,1.791,0.0105,0.0105,2.75 1.94/1.96,500,1.791,0.0105,,,
 2026-12-12T18:30:58+00:00,937d5d2a271843f9e36240ad5adde19d,soccer_france_ligue_one,Angers – Strasbourg,Angers,Strasbourg,2026-12-12T19:45:00+00:00,totals,Under 2.5,2.5,2.08,2.058,0.0105,0.0105,2.75 2.14/1.79,350,2.058,0.0105,,,
-2026-12-12T18:50:42+00:00,23af5162e573cc8ef3b0329d416d542c,soccer_belgium_first_div,SV Zulte-Waregem – Standard Liege,SV Zulte-Waregem,Standard Liege,2026-12-12T19:45:00+00:00,h2h,1,,2.5,2.472,0.0114,0.0066,2.42,300,,,,,
+2026-12-12T18:50:42+00:00,23af5162e573cc8ef3b0329d416d542c,soccer_belgium_first_div,SV Zulte-Waregem – Standard Liege,SV Zulte-Waregem,Standard Liege,2026-12-12T19:45:00+00:00,h2h,1,,2.5,2.472,0.0114,0.0066,2.42,300,2.484,0.0066,,,
+2026-12-12T18:55:36+00:00,bec1ad503aced23244a12656112a1292,soccer_france_ligue_one,Nice – RC Lens,Nice,RC Lens,2026-12-12T19:45:00+00:00,h2h,1,,2.5,2.457,0.0176,0.0334,2.37,450,,,,,
