@@ -357,3 +357,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-12T11:45:50+00:00,03d0ea6c1b571750b334dda9dcdb2086,soccer_france_ligue_two,Pau FC – Saint Etienne,Pau FC,Saint Etienne,2026-12-12T13:00:00+00:00,totals,Under 2.5,2.5,1.87,1.851,0.0105,0.0105,2.25 1.84/2.04,450,1.874,-0.0020,,,
 2026-12-12T12:01:10+00:00,e7d99229906cb5415e41b96f3e1319bc,soccer_italy_serie_a,Cagliari – Venezia,Cagliari,Venezia,2026-12-12T14:00:00+00:00,h2h,2,,2.7,2.596,0.0400,0.0448,2.53,900,2.729,-0.0105,,,
 2026-12-12T12:01:10+00:00,f83e7ae648d3630d3faf7754b8928b19,soccer_saudi_arabia_pro_league,Al-Fateh – Al-Kholood,Al-Fateh,Al-Kholood,2026-12-16T14:30:00+00:00,totals,Över 2.5,2.5,1.61,1.553,0.0364,0.0364,3.25 1.98/1.81,2250,,,,,
+2026-12-12T13:05:36+00:00,e7d99229906cb5415e41b96f3e1319bc,soccer_italy_serie_a,Cagliari – Venezia,Cagliari,Venezia,2026-12-12T14:00:00+00:00,h2h,X,,3.25,3.208,0.0131,0.0158,3.12,200,,,,,
