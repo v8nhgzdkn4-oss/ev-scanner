@@ -349,4 +349,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-11T19:10:56+00:00,04006bf5491b1c28063fcc8f2dfeda90,soccer_france_ligue_one,Auxerre – Toulouse,Auxerre,Toulouse,2026-12-11T19:45:00+00:00,h2h,X,,3.85,3.779,0.0187,0.0124,3.68,250,3.803,0.0124,1-1,W,712
 2026-12-12T07:01:12+00:00,b98705db1a69c7166527803c3fb333fb,soccer_spain_la_liga,Villarreal – Rayo Vallecano,Villarreal,Rayo Vallecano,2026-12-12T15:15:00+00:00,h2h,2,,5.4,5.090,0.0608,0.0580,4.82,500,,,,,
 2026-12-12T07:01:12+00:00,a0779dbc294bff027431b9ab20c1ef45,soccer_spain_la_liga,Málaga – Barcelona,Málaga,Barcelona,2026-12-12T17:30:00+00:00,totals,Över 4.5,4.5,2.5,2.384,0.0487,0.0487,4.0 1.86/2.01,1200,,,,,
-2026-12-12T09:50:44+00:00,3d638be17e2915d1d80ad916bd21aaf3,soccer_turkey_super_league,Erzurum BB – Kasimpasa SK,Erzurum BB,Kasimpasa SK,2026-12-12T10:30:00+00:00,h2h,1,,2.55,2.524,0.0102,0.0064,2.47,250,2.534,0.0064,,,
+2026-12-12T09:50:44+00:00,3d638be17e2915d1d80ad916bd21aaf3,soccer_turkey_super_league,Erzurum BB – Kasimpasa SK,Erzurum BB,Kasimpasa SK,2026-12-12T10:30:00+00:00,h2h,1,,2.55,2.524,0.0102,0.0064,2.47,250,2.448,0.0417,,,
