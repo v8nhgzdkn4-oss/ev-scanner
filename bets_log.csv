@@ -308,7 +308,7 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-09T19:11:01+00:00,1acb765b628f5ee04071df556d5fe842,soccer_uefa_champs_league,LASK – Fenerbahce,LASK,Fenerbahce,2026-12-09T20:00:00+00:00,h2h,2,,2.35,2.296,0.0236,0.0298,2.24,650,2.240,0.0492,2-2,L,-650
 2026-12-09T19:20:42+00:00,a0b196dc9126e2ff5b24e07f0b7cbad1,soccer_uefa_champs_league,RC Lens – Bodø/Glimt,RC Lens,Bodø/Glimt,2026-12-09T20:00:00+00:00,h2h,2,,2.95,2.887,0.0219,0.0258,2.8,400,2.854,0.0335,4-0,L,-400
 2026-12-09T19:35:42+00:00,6ddce5902e5c5ac846dabd4f66559755,soccer_spain_segunda_division,Andorra CF – Mallorca,Andorra CF,Mallorca,2026-12-09T20:00:00+00:00,h2h,1,,2.48,2.448,0.0130,0.0038,2.41,350,,,1-0,W,518
-2026-12-10T07:01:11+00:00,0b4ddf306f33fb8a847d427dd07b68f0,soccer_spain_segunda_division,SD Eibar – Sporting Gijón,SD Eibar,Sporting Gijón,2026-12-13T13:00:00+00:00,h2h,2,,4.5,4.286,0.0499,0.0499,4.0,550,4.065,0.1070,,,
+2026-12-10T07:01:11+00:00,0b4ddf306f33fb8a847d427dd07b68f0,soccer_spain_segunda_division,SD Eibar – Sporting Gijón,SD Eibar,Sporting Gijón,2026-12-13T13:00:00+00:00,h2h,2,,4.5,4.286,0.0499,0.0499,4.0,550,4.032,0.1160,,,
 2026-12-10T12:01:25+00:00,d62405187df08a62c8248b1e99618f92,soccer_uefa_europa_league,Bournemouth – Viktoria Plzeň,Bournemouth,Viktoria Plzeň,2026-12-10T20:00:00+00:00,h2h,2,,12.0,11.220,0.0695,0.0677,10.1,250,8.344,0.4382,2-3,W,2750
 2026-12-10T12:01:25+00:00,53e8fe5cddc0274fa5b093aa1c31b239,soccer_uefa_europa_league,AC Milan – Sunderland,AC Milan,Sunderland,2026-12-10T20:00:00+00:00,h2h,2,,4.6,4.395,0.0467,0.0579,4.16,500,4.306,0.0683,3-0,L,-500
 2026-12-10T12:01:25+00:00,125a811d4892638eccd0ef01051664c9,soccer_uefa_europa_league,Bayer Leverkusen – Besiktas JK,Bayer Leverkusen,Besiktas JK,2026-12-10T20:00:00+00:00,h2h,1,,1.48,1.426,0.0379,0.0404,1.4,2250,1.409,0.0504,4-0,W,1080
@@ -415,3 +415,5 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-13T12:01:09+00:00,2c8e89da011b4cea07b855999e1af51d,soccer_epl,Arsenal – Bournemouth,Arsenal,Bournemouth,2026-12-13T14:00:00+00:00,h2h,2,,5.8,5.478,0.0587,0.0670,5.14,450,,,,,
 2026-12-13T12:01:09+00:00,3403ebd7d24ba00a0205b0cca08611cf,soccer_france_ligue_one,Lorient – Lille,Lorient,Lille,2026-12-13T14:00:00+00:00,h2h,2,,2.5,2.407,0.0384,0.0431,2.35,950,,,,,
 2026-12-13T12:01:09+00:00,6a21bda9a4928a268d1cf1c325cc4c2e,soccer_epl,Liverpool – Tottenham Hotspur,Liverpool,Tottenham Hotspur,2026-12-19T17:30:00+00:00,h2h,2,,4.1,3.855,0.0637,0.0627,3.63,750,,,,,
+2026-12-13T12:15:45+00:00,99d848d898eb91d58263d1667d614bf0,soccer_turkey_super_league,Goztepe – Torku Konyaspor,Goztepe,Torku Konyaspor,2026-12-13T13:00:00+00:00,h2h,1,,1.88,1.853,0.0147,0.0196,1.81,650,,,,,
+2026-12-13T12:15:45+00:00,b38ec650f4b3424d306bbad474efc702,soccer_switzerland_superleague,FC Luzern – Servette,FC Luzern,Servette,2026-12-13T13:00:00+00:00,h2h,1,,2.02,1.999,0.0105,0.0137,1.95,400,,,,,
