@@ -431,4 +431,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-13T15:45:45+00:00,f6f4ca507cfce97686f1805091e6e4d2,soccer_italy_serie_a,Parma – Fiorentina,Parma,Fiorentina,2026-12-13T17:00:00+00:00,h2h,X,,4.0,3.909,0.0232,0.0247,3.76,300,3.878,0.0315,,,
 2026-12-13T15:45:45+00:00,f6f4ca507cfce97686f1805091e6e4d2,soccer_italy_serie_a,Parma – Fiorentina,Parma,Fiorentina,2026-12-13T17:00:00+00:00,h2h,1,,5.3,5.234,0.0126,0.0128,5.0,100,5.435,-0.0248,,,
 2026-12-13T15:50:38+00:00,5f1e91629baa58dae637cf7083427401,soccer_germany_bundesliga,TSG Hoffenheim – Bayern Munich,TSG Hoffenheim,Bayern Munich,2026-12-13T16:30:00+00:00,h2h,X,,4.5,4.367,0.0305,0.0301,4.21,350,4.376,0.0283,,,
-2026-12-13T16:15:51+00:00,57010a7edc5451a1d9ec15fc93b19ca4,soccer_spain_segunda_division,Córdoba – CD Castellón,Córdoba,CD Castellón,2026-12-13T17:30:00+00:00,h2h,1,,2.8,2.733,0.0246,0.0226,2.66,500,,,,,
+2026-12-13T16:15:51+00:00,57010a7edc5451a1d9ec15fc93b19ca4,soccer_spain_segunda_division,Córdoba – CD Castellón,Córdoba,CD Castellón,2026-12-13T17:30:00+00:00,h2h,1,,2.8,2.733,0.0246,0.0226,2.66,500,2.738,0.0226,,,
