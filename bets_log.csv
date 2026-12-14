@@ -453,3 +453,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-14T17:01:22+00:00,834c865f2541c138dfdfd6bb5f515b7d,soccer_england_league2,Newport County – Oldham Athletic,Newport County,Oldham Athletic,2026-12-19T15:00:00+00:00,h2h,1,,2.38,2.291,0.0387,0.0387,2.19,1050,,,,,
 2026-12-14T17:01:22+00:00,123eb3245cb35119f7e92cb22c1232be,soccer_england_league2,Walsall – Shrewsbury Town,Walsall,Shrewsbury Town,2026-12-19T15:00:00+00:00,totals,Över 2.5,2.5,1.83,1.766,0.0362,0.0362,2.75 1.85/1.93,1650,,,,,
 2026-12-14T17:01:22+00:00,123eb3245cb35119f7e92cb22c1232be,soccer_england_league2,Walsall – Shrewsbury Town,Walsall,Shrewsbury Town,2026-12-19T15:00:00+00:00,h2h,1,,2.08,2.019,0.0302,0.0302,1.94,1050,,,,,
+2026-12-14T17:20:38+00:00,7c5fde1cdc8e1f1e9437d7e5f9a8bb12,soccer_poland_ekstraklasa,Piast Gliwice – Zagłębie Lubin,Piast Gliwice,Zagłębie Lubin,2026-12-14T18:00:00+00:00,h2h,1,,2.05,2.011,0.0195,0.0150,1.97,700,,,,,
