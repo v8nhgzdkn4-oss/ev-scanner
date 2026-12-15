@@ -464,3 +464,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-15T07:01:16+00:00,a05e3e42e31ae8552773d5590ecb1064,soccer_turkey_super_league,Trabzonspor – Kocaelispor,Trabzonspor,Kocaelispor,2026-12-21T17:00:00+00:00,h2h,2,,8.0,7.362,0.0866,0.0866,6.49,450,7.362,0.0866,,,
 2026-12-15T14:10:47+00:00,170e32e5c0094c39ceb17301c4b73875,soccer_saudi_arabia_pro_league,Al-Hazem – Al-Qadsiah,Al-Hazem,Al-Qadsiah,2026-12-15T14:50:00+00:00,h2h,1,,6.75,6.128,0.1015,0.1468,5.32,650,5.886,0.1468,,,
 2026-12-15T17:01:18+00:00,a23ab2df6f8cb0197a261ad4d3d5d9a6,soccer_spain_copa_del_rey,UE Sant Andreu – Valencia,UE Sant Andreu,Valencia,2026-12-16T20:00:00+00:00,h2h,1,,4.25,4.068,0.0447,0.0612,3.62,500,,,,,
+2026-12-15T18:50:40+00:00,b452ae73600e99f54b6af40e87d8aea6,soccer_england_league1,Peterborough United – Notts County,Peterborough United,Notts County,2026-12-15T19:45:00+00:00,h2h,2,,2.9,2.868,0.0112,0.0040,2.79,200,,,,,
