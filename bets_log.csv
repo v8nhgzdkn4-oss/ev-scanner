@@ -474,3 +474,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-16T12:01:12+00:00,095c19f80bd35e205b1282593ac16f21,soccer_france_coupe_de_france,Racing Club de France – Le Havre,Racing Club de France,Le Havre,2026-12-19T17:00:00+00:00,h2h,1,,4.4,4.151,0.0600,0.0600,3.7,650,,,,,
 2026-12-16T13:45:47+00:00,3d7902323a983254952cd6eb8ea963f6,soccer_saudi_arabia_pro_league,Al-Shabab – Neom,Al-Shabab,Neom,2026-12-16T14:45:00+00:00,h2h,2,,2.95,2.912,0.0130,0.0140,2.78,250,3.044,-0.0310,,,
 2026-12-16T15:35:38+00:00,f5a85fcc3536fea2e496c940c45b775b,soccer_saudi_arabia_pro_league,Al-Fayha – Al-Nassr,Al-Fayha,Al-Nassr,2026-12-16T16:00:00+00:00,h2h,2,,1.28,1.257,0.0185,0.0209,1.23,2250,,,,,
+2026-12-16T15:45:40+00:00,299d960154a50715d7095f413f6a9770,soccer_greece_super_league,Atromitos Athens – AEK Athens,Atromitos Athens,AEK Athens,2026-12-16T17:00:00+00:00,h2h,2,,1.47,1.434,0.0249,0.0311,1.4,2000,,,,,
