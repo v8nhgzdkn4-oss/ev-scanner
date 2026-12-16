@@ -472,3 +472,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-16T07:01:26+00:00,2876473402d898662157c4c2fbf7a033,soccer_italy_serie_a,Genoa – Udinese,Genoa,Udinese,2026-12-20T17:00:00+00:00,h2h,X,,3.35,3.207,0.0445,0.0520,3.08,700,3.184,0.0520,,,
 2026-12-16T12:01:12+00:00,2ff05e8e8937a89b83cd5a39dc6ece49,soccer_germany_bundesliga2,FC St. Pauli – Hertha Berlin,FC St. Pauli,Hertha Berlin,2026-12-19T12:00:00+00:00,h2h,2,,2.43,2.351,0.0336,0.0336,2.27,900,,,,,
 2026-12-16T12:01:12+00:00,095c19f80bd35e205b1282593ac16f21,soccer_france_coupe_de_france,Racing Club de France – Le Havre,Racing Club de France,Le Havre,2026-12-19T17:00:00+00:00,h2h,1,,4.4,4.151,0.0600,0.0600,3.7,650,,,,,
+2026-12-16T13:45:47+00:00,3d7902323a983254952cd6eb8ea963f6,soccer_saudi_arabia_pro_league,Al-Shabab – Neom,Al-Shabab,Neom,2026-12-16T14:45:00+00:00,h2h,2,,2.95,2.912,0.0130,0.0140,2.78,250,,,,,
