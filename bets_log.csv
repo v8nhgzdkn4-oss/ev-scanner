@@ -478,4 +478,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-16T17:10:47+00:00,15d5ff552f67238e6f5542b50b29e7cc,soccer_spain_copa_del_rey,Girona – Alavés,Girona,Alavés,2026-12-16T18:00:00+00:00,h2h,2,,2.35,2.303,0.0206,0.0216,2.22,550,2.288,0.0272,,,
 2026-12-16T17:25:38+00:00,8c1f815d46236f55d8535b7d0dfe9b2a,soccer_spain_copa_del_rey,CD Castellón – Albacete,CD Castellón,Albacete,2026-12-16T18:00:00+00:00,h2h,2,,4.9,4.680,0.0469,0.0616,4.31,450,4.616,0.0616,,,
 2026-12-16T18:55:34+00:00,d13f28ebaf146721743051a28a78e84e,soccer_italy_coppa_italia,Napoli – Fiorentina,Napoli,Fiorentina,2026-12-16T20:00:00+00:00,h2h,2,,4.35,4.246,0.0245,0.0214,4.08,250,3.976,0.0942,,,
-2026-12-16T19:10:37+00:00,74cf1b24b3733833e8559ceb41ad061f,soccer_england_efl_cup,Liverpool – Bournemouth,Liverpool,Bournemouth,2026-12-16T20:00:00+00:00,h2h,2,,3.35,3.316,0.0102,0.0117,3.2,150,,,,,
+2026-12-16T19:10:37+00:00,74cf1b24b3733833e8559ceb41ad061f,soccer_england_efl_cup,Liverpool – Bournemouth,Liverpool,Bournemouth,2026-12-16T20:00:00+00:00,h2h,2,,3.35,3.316,0.0102,0.0117,3.2,150,3.311,0.0117,,,
