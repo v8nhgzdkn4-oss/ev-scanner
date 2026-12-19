@@ -383,7 +383,7 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-12T17:01:14+00:00,f5a85fcc3536fea2e496c940c45b775b,soccer_saudi_arabia_pro_league,Al-Fayha – Al-Nassr,Al-Fayha,Al-Nassr,2026-12-16T17:30:00+00:00,totals,Under 3.5,3.5,1.94,1.812,0.0705,0.0705,3.25 1.86/1.88,2250,1.820,0.0658,2-4,L,-2250
 2026-12-12T17:01:14+00:00,bab6fbb8177710d49f5fc7187ebc1dea,soccer_efl_champ,Millwall – Charlton Athletic,Millwall,Charlton Athletic,2026-12-19T12:30:00+00:00,h2h,2,,5.0,4.584,0.0907,0.0907,4.27,850,4.181,0.1959,,,
 2026-12-12T17:01:14+00:00,35a3e963cb6e430287abe6e6e2f8cb37,soccer_efl_champ,Watford – Bolton Wanderers,Watford,Bolton Wanderers,2026-12-19T12:30:00+00:00,h2h,2,,2.8,2.655,0.0544,0.0544,2.55,1150,2.937,-0.0465,,,
-2026-12-12T17:01:14+00:00,3bef3bad1b2b9e9efce577c099539689,soccer_italy_serie_b,Padova – Cesena FC,Padova,Cesena FC,2026-12-19T14:00:00+00:00,h2h,2,,2.63,2.495,0.0542,0.0542,2.38,1250,2.295,0.1460,,,
+2026-12-12T17:01:14+00:00,3bef3bad1b2b9e9efce577c099539689,soccer_italy_serie_b,Padova – Cesena FC,Padova,Cesena FC,2026-12-19T14:00:00+00:00,h2h,2,,2.63,2.495,0.0542,0.0542,2.38,1250,2.555,0.0292,,,
 2026-12-12T17:01:14+00:00,592b678b0f51776333175cc4990ca4fd,soccer_germany_bundesliga,FSV Mainz 05 – 1. FC Köln,FSV Mainz 05,1. FC Köln,2026-12-19T14:30:00+00:00,h2h,2,,4.6,4.333,0.0616,0.0565,4.05,650,3.501,0.3139,,,
 2026-12-12T17:01:14+00:00,89ba6600a4435ce9f3105249d817181f,soccer_germany_bundesliga,Augsburg – SC Paderborn,Augsburg,SC Paderborn,2026-12-19T14:30:00+00:00,h2h,1,,1.83,1.762,0.0386,0.0391,1.71,1750,1.553,0.1783,,,
 2026-12-12T17:01:14+00:00,91ca811407fc5b82208b43efda901a3d,soccer_spl,Dundee United – Kilmarnock,Dundee United,Kilmarnock,2026-12-19T15:00:00+00:00,h2h,2,,4.25,3.888,0.0932,0.0932,3.64,1100,3.281,0.2955,,,
@@ -515,3 +515,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-19T12:05:38+00:00,b2f32707c4c710e7e6990083eb43f6c4,soccer_efl_champ,Birmingham City – West Ham United,Birmingham City,West Ham United,2026-12-19T12:30:00+00:00,h2h,1,,2.75,2.676,0.0278,0.0335,2.59,600,,,,,
 2026-12-19T12:05:38+00:00,fc73f0c76cc7c7d2a4c371486578dddd,soccer_epl,Brentford – Newcastle United,Brentford,Newcastle United,2026-12-19T12:30:00+00:00,h2h,1,,2.08,2.058,0.0108,0.0089,2.02,350,,,,,
 2026-12-19T12:45:51+00:00,963131def7259a44820e61116b525312,soccer_italy_serie_b,Vicenza – Südtirol,Vicenza,Südtirol,2026-12-19T14:00:00+00:00,h2h,X,,3.2,3.125,0.0241,0.0240,3.03,400,3.125,0.0240,,,
+2026-12-19T13:05:45+00:00,b857ec611e5bcede079ed808e01ddc22,soccer_italy_serie_a,Sassuolo – Parma,Sassuolo,Parma,2026-12-19T14:00:00+00:00,h2h,1,,1.85,1.799,0.0285,0.0283,1.77,1250,,,,,
