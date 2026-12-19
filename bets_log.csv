@@ -550,3 +550,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-19T17:01:25+00:00,0769faea51c65462be4cab5bfdd2f3ad,soccer_england_league1,Stevenage – Reading,Stevenage,Reading,2026-12-26T15:00:00+00:00,totals,Över 2.5,2.5,1.94,1.849,0.0492,0.0492,2.75 1.97/1.85,1950,,,,,
 2026-12-19T17:01:25+00:00,31bb32c2a600456b95235768d44f8abf,soccer_italy_serie_b,Avellino – Juve Stabia,Avellino,Juve Stabia,2026-12-26T16:15:00+00:00,h2h,1,,2.05,1.920,0.0676,0.0676,1.85,2250,,,,,
 2026-12-19T17:01:25+00:00,31bb32c2a600456b95235768d44f8abf,soccer_italy_serie_b,Avellino – Juve Stabia,Avellino,Juve Stabia,2026-12-26T16:15:00+00:00,totals,Över 2.5,2.5,1.95,1.885,0.0347,0.0347,2.75 2.01/1.81,1350,,,,,
+2026-12-19T17:15:46+00:00,b3b477c9804e50af5e98af16a603b3e0,soccer_italy_serie_b,Ascoli – Modena,Ascoli,Modena,2026-12-19T18:30:00+00:00,h2h,X,,3.4,3.345,0.0164,0.0147,3.24,250,,,,,
