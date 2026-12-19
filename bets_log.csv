@@ -537,3 +537,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-19T14:20:47+00:00,3e1b08cd98612c721defb58a375b1920,soccer_spain_la_liga,Valencia – Espanyol,Valencia,Espanyol,2026-12-19T15:15:00+00:00,h2h,X,,3.45,3.404,0.0136,0.0103,3.32,200,3.369,0.0241,,,
 2026-12-19T14:35:34+00:00,1bf9dbe4e180ab785b3cde64bf93ee53,soccer_england_league1,Bromley FC – Bradford City,Bromley FC,Bradford City,2026-12-19T15:00:00+00:00,h2h,1,,4.9,4.697,0.0433,0.0562,4.37,400,,,,,
 2026-12-19T14:35:34+00:00,089edba61d74bf3780afc8a8ce44705e,soccer_belgium_first_div,SK Beveren – KV Mechelen,SK Beveren,KV Mechelen,2026-12-19T15:00:00+00:00,h2h,1,,1.83,1.797,0.0183,0.0199,1.76,850,,,,,
+2026-12-19T15:20:57+00:00,bee0de3c1751a82a55302f952660018d,soccer_italy_serie_b,Empoli – Sampdoria,Empoli,Sampdoria,2026-12-19T16:15:00+00:00,h2h,X,,3.3,3.236,0.0199,0.0216,3.13,300,,,,,
