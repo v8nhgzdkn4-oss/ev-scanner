@@ -519,3 +519,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-19T13:15:47+00:00,5bafa1b758a20126ef088dbf3846ab74,soccer_france_coupe_de_france,Thaon – US Quevilly-Rouen,Thaon,US Quevilly-Rouen,2026-12-19T14:30:00+00:00,totals,Under 3.5,3.5,1.47,1.453,0.0116,0.0116,2.75 2.0/1.83,950,1.453,0.0116,,,
 2026-12-19T13:20:46+00:00,b857ec611e5bcede079ed808e01ddc22,soccer_italy_serie_a,Sassuolo – Parma,Sassuolo,Parma,2026-12-19T14:00:00+00:00,totals,Under 2.5,2.5,2.04,2.000,0.0200,0.0200,2.5 1.95/1.95,700,2.083,-0.0205,,,
 2026-12-19T13:35:43+00:00,c1eac13401d6f10ac009eff853faf412,soccer_italy_serie_b,Carrarese – Avellino,Carrarese,Avellino,2026-12-19T14:00:00+00:00,h2h,1,,2.12,2.070,0.0241,0.0215,2.03,800,,,,,
+2026-12-19T13:40:43+00:00,592b678b0f51776333175cc4990ca4fd,soccer_germany_bundesliga,FSV Mainz 05 – 1. FC Köln,FSV Mainz 05,1. FC Köln,2026-12-19T14:30:00+00:00,totals,Över 3.5,3.5,2.4,2.373,0.0115,0.0115,3.0 1.81/2.12,300,,,,,
