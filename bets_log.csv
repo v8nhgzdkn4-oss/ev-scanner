@@ -528,3 +528,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-19T13:45:46+00:00,9dd42e92d8bdd4f00d3e2edff87ca23b,soccer_england_league1,Wycombe Wanderers – Doncaster Rovers,Wycombe Wanderers,Doncaster Rovers,2026-12-19T15:00:00+00:00,h2h,2,,4.1,4.058,0.0104,0.0222,3.82,150,4.011,0.0222,,,
 2026-12-19T13:51:05+00:00,02ace7616ffddd2ba9e6334067f28600,soccer_efl_champ,Southampton – Blackburn Rovers,Southampton,Blackburn Rovers,2026-12-19T15:00:00+00:00,h2h,1,,1.54,1.506,0.0226,0.0232,1.48,1550,1.505,0.0232,,,
 2026-12-19T13:51:05+00:00,a032434a31244db32641b15f224568b4,soccer_england_league1,Wimbledon – Oxford United,Wimbledon,Oxford United,2026-12-19T15:00:00+00:00,h2h,1,,4.1,4.011,0.0223,0.0268,3.81,250,3.993,0.0268,,,
+2026-12-19T14:01:08+00:00,3e1b08cd98612c721defb58a375b1920,soccer_spain_la_liga,Valencia – Espanyol,Valencia,Espanyol,2026-12-19T15:15:00+00:00,h2h,2,,3.7,3.654,0.0125,0.0154,3.54,150,,,,,
