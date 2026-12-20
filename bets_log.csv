@@ -553,3 +553,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-19T17:15:46+00:00,b3b477c9804e50af5e98af16a603b3e0,soccer_italy_serie_b,Ascoli – Modena,Ascoli,Modena,2026-12-19T18:30:00+00:00,h2h,X,,3.4,3.345,0.0164,0.0147,3.24,250,3.609,-0.0579,0-2,L,-250
 2026-12-19T19:01:12+00:00,609b2e14389497dc5d19d823b8afba64,soccer_italy_serie_a,AS Roma – Juventus,AS Roma,Juventus,2026-12-19T19:45:00+00:00,h2h,1,,2.16,2.130,0.0143,0.0147,2.09,450,2.200,-0.0180,0-3,L,-450
 2026-12-20T07:01:25+00:00,99bda48fd8bed04e7157ac15a1b50a9a,soccer_epl,Chelsea – Aston Villa,Chelsea,Aston Villa,2026-12-21T20:00:00+00:00,h2h,2,,3.65,3.498,0.0434,0.0452,3.37,600,,,,,
+2026-12-20T10:30:59+00:00,cfd920b2d2ab74a4aca0d260556fd330,soccer_netherlands_eredivisie,NEC Nijmegen – ADO Den Haag,NEC Nijmegen,ADO Den Haag,2026-12-20T11:15:00+00:00,h2h,2,,6.0,5.821,0.0307,0.0455,5.39,250,,,,,
