@@ -576,4 +576,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-20T14:31:00+00:00,593bcd45094c3d311ec8ab0ce33ccd34,soccer_switzerland_superleague,FC Thun – FC Sion,FC Thun,FC Sion,2026-12-20T15:30:00+00:00,h2h,2,,1.93,1.904,0.0134,0.0165,1.86,550,1.887,0.0230,,,
 2026-12-20T14:50:43+00:00,26db0f34cd9185b4ee432fa46b96cbcb,soccer_spain_la_liga,Celta Vigo – Atlético Madrid,Celta Vigo,Atlético Madrid,2026-12-20T15:15:00+00:00,h2h,2,,2.06,2.024,0.0179,0.0127,2.0,650,,,,,
 2026-12-20T15:01:34+00:00,a4ffd16f2876f9a4652014db1ab35f54,soccer_italy_serie_b,Palermo – Virtus Entella,Palermo,Virtus Entella,2026-12-20T16:15:00+00:00,h2h,1,,1.43,1.404,0.0184,0.0209,1.38,1600,1.399,0.0222,,,
-2026-12-20T15:50:41+00:00,2e239394231e332cde58e71075761dab,soccer_germany_bundesliga,Union Berlin – TSG Hoffenheim,Union Berlin,TSG Hoffenheim,2026-12-20T16:30:00+00:00,h2h,2,,1.81,1.763,0.0268,0.0298,1.73,1250,,,,,
+2026-12-20T15:50:41+00:00,2e239394231e332cde58e71075761dab,soccer_germany_bundesliga,Union Berlin – TSG Hoffenheim,Union Berlin,TSG Hoffenheim,2026-12-20T16:30:00+00:00,h2h,2,,1.81,1.763,0.0268,0.0298,1.73,1250,1.758,0.0298,,,
