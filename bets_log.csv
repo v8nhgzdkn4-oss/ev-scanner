@@ -581,3 +581,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-20T16:15:49+00:00,e37452b3e3fadd50727efd890672c99b,soccer_spain_la_liga,Getafe – Levante,Getafe,Levante,2026-12-20T17:30:00+00:00,h2h,X,,3.35,3.281,0.0211,0.0215,3.19,350,3.183,0.0524,,,
 2026-12-20T16:15:49+00:00,e37452b3e3fadd50727efd890672c99b,soccer_spain_la_liga,Getafe – Levante,Getafe,Levante,2026-12-20T17:30:00+00:00,h2h,1,,2.43,2.398,0.0132,0.0132,2.35,350,2.439,-0.0038,,,
 2026-12-20T16:40:43+00:00,14ae68bd710391eadfb3b79640bfd3c5,soccer_belgium_first_div,Union Saint-Gilloise – Club Brugge,Union Saint-Gilloise,Club Brugge,2026-12-20T17:30:00+00:00,totals,Över 3.5,3.5,2.25,2.214,0.0162,0.0162,3.25 1.92/1.97,500,2.403,-0.0637,,,
+2026-12-20T16:55:48+00:00,b6df888a4e89e3e431437e7d5bc8c56b,soccer_spain_la_liga,Alavés – Elche CF,Alavés,Elche CF,2026-12-20T17:30:00+00:00,h2h,X,,3.9,3.850,0.0130,0.0166,3.71,150,,,,,
