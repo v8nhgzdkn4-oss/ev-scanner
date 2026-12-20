@@ -568,4 +568,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-20T12:45:45+00:00,d77966ec6ba0c8de6c15541c939b1485,soccer_epl,Sunderland – Crystal Palace,Sunderland,Crystal Palace,2026-12-20T14:00:00+00:00,totals,Under 2.5,2.5,1.82,1.789,0.0176,0.0176,2.25 1.93/1.98,800,1.708,0.0656,,,
 2026-12-20T12:55:55+00:00,d77966ec6ba0c8de6c15541c939b1485,soccer_epl,Sunderland – Crystal Palace,Sunderland,Crystal Palace,2026-12-20T14:00:00+00:00,h2h,1,,2.7,2.598,0.0393,0.0664,2.48,850,2.762,-0.0223,,,
 2026-12-20T12:55:55+00:00,4f187b95a94aa710c1110225c05a7313,soccer_epl,Nottingham Forest – Everton,Nottingham Forest,Everton,2026-12-20T14:00:00+00:00,h2h,X,,3.4,3.360,0.0118,0.0077,3.28,200,3.377,0.0067,,,
-2026-12-20T13:01:13+00:00,4f187b95a94aa710c1110225c05a7313,soccer_epl,Nottingham Forest – Everton,Nottingham Forest,Everton,2026-12-20T14:00:00+00:00,h2h,2,,3.45,3.385,0.0191,0.0184,3.3,300,,,,,
+2026-12-20T13:01:13+00:00,4f187b95a94aa710c1110225c05a7313,soccer_epl,Nottingham Forest – Everton,Nottingham Forest,Everton,2026-12-20T14:00:00+00:00,h2h,2,,3.45,3.385,0.0191,0.0184,3.3,300,3.388,0.0184,,,
