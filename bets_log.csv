@@ -596,3 +596,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-21T07:01:24+00:00,32a32463c9642d094b2b9904ac953a75,soccer_italy_serie_b,Modena – Palermo,Modena,Palermo,2026-12-27T11:30:00+00:00,h2h,X,,3.5,3.359,0.0421,0.0421,3.19,650,3.359,0.0421,,,
 2026-12-21T07:01:24+00:00,72759da6fb4e8aabb71b26a68f4a6dfb,soccer_italy_serie_b,Cesena FC – Pisa,Cesena FC,Pisa,2026-12-27T16:15:00+00:00,totals,Över 2.5,2.5,1.91,1.853,0.0307,0.0307,2.75 1.98/1.85,1250,1.853,0.0307,,,
 2026-12-21T07:01:24+00:00,5b74cd66d034e40568553b0e702b69f1,soccer_epl,Manchester United – Nottingham Forest,Manchester United,Nottingham Forest,2026-12-27T16:30:00+00:00,h2h,2,,3.5,3.364,0.0403,0.0514,3.2,600,3.341,0.0474,,,
+2026-12-21T14:05:37+00:00,9fbf405130be6425fe8c14643dcee1bd,soccer_saudi_arabia_pro_league,Al-Riyadh – Al-Hilal,Al-Riyadh,Al-Hilal,2026-12-21T14:45:00+00:00,h2h,2,,1.09,1.071,0.0178,0.0178,1.06,2250,,,,,
