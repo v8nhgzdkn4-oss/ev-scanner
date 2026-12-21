@@ -597,4 +597,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-21T07:01:24+00:00,72759da6fb4e8aabb71b26a68f4a6dfb,soccer_italy_serie_b,Cesena FC – Pisa,Cesena FC,Pisa,2026-12-27T16:15:00+00:00,totals,Över 2.5,2.5,1.91,1.853,0.0307,0.0307,2.75 1.98/1.85,1250,1.853,0.0307,,,
 2026-12-21T07:01:24+00:00,5b74cd66d034e40568553b0e702b69f1,soccer_epl,Manchester United – Nottingham Forest,Manchester United,Nottingham Forest,2026-12-27T16:30:00+00:00,h2h,2,,3.5,3.364,0.0403,0.0514,3.2,600,3.341,0.0474,,,
 2026-12-21T14:05:37+00:00,9fbf405130be6425fe8c14643dcee1bd,soccer_saudi_arabia_pro_league,Al-Riyadh – Al-Hilal,Al-Riyadh,Al-Hilal,2026-12-21T14:45:00+00:00,h2h,2,,1.09,1.071,0.0178,0.0178,1.06,2250,1.071,0.0179,,,
-2026-12-21T15:46:10+00:00,e6308e90e7c8cbe47a1463f4f78e4021,soccer_norway_eliteserien,HamKam – Kongsvinger,HamKam,Kongsvinger,2026-12-21T17:00:00+00:00,h2h,1,,1.54,1.520,0.0130,0.0130,1.49,900,,,,,
+2026-12-21T15:46:10+00:00,e6308e90e7c8cbe47a1463f4f78e4021,soccer_norway_eliteserien,HamKam – Kongsvinger,HamKam,Kongsvinger,2026-12-21T17:00:00+00:00,h2h,1,,1.54,1.520,0.0130,0.0130,1.49,900,1.520,0.0130,,,
