@@ -600,4 +600,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-21T15:46:10+00:00,e6308e90e7c8cbe47a1463f4f78e4021,soccer_norway_eliteserien,HamKam – Kongsvinger,HamKam,Kongsvinger,2026-12-21T17:00:00+00:00,h2h,1,,1.54,1.520,0.0130,0.0130,1.49,900,1.552,-0.0075,,,
 2026-12-21T16:25:40+00:00,beb2148fb9621e1601b8aa7ed0da2378,soccer_saudi_arabia_pro_league,Al-Ittihad – Al-Shabab,Al-Ittihad,Al-Shabab,2026-12-21T17:00:00+00:00,h2h,2,,3.2,3.127,0.0232,0.0245,2.97,400,3.123,0.0245,,,
 2026-12-21T18:40:50+00:00,725bda00c218e33bda085f87ce847b52,soccer_spain_segunda_division,Celta Fortuna – CD Eldense,Celta Fortuna,CD Eldense,2026-12-21T19:30:00+00:00,h2h,2,,2.4,2.369,0.0132,0.0104,2.32,350,2.375,0.0104,,,
-2026-12-21T18:45:46+00:00,757d17128db67ba3b3eb351149229ff8,soccer_spain_la_liga,Athletic Bilbao – Real Betis,Athletic Bilbao,Real Betis,2026-12-21T20:00:00+00:00,h2h,X,,3.95,3.895,0.0140,0.0227,3.74,200,,,,,
+2026-12-21T18:45:46+00:00,757d17128db67ba3b3eb351149229ff8,soccer_spain_la_liga,Athletic Bilbao – Real Betis,Athletic Bilbao,Real Betis,2026-12-21T20:00:00+00:00,h2h,X,,3.95,3.895,0.0140,0.0227,3.74,200,3.862,0.0227,,,
