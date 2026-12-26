@@ -625,4 +625,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-26T14:25:36+00:00,7fdf278e53d5b6f253ba7a250c51c521,soccer_england_league2,Tranmere Rovers – Accrington Stanley,Tranmere Rovers,Accrington Stanley,2026-12-26T15:00:00+00:00,h2h,2,,3.25,3.155,0.0302,0.0272,3.02,500,3.164,0.0272,,,
 2026-12-26T14:25:36+00:00,349745043b05effe34569290eedc0ba8,soccer_spl,Celtic – Motherwell,Celtic,Motherwell,2026-12-26T15:00:00+00:00,totals,Under 3.5,3.5,2.06,2.016,0.0216,0.0216,3.5 1.92/1.95,750,2.016,0.0216,,,
 2026-12-26T14:25:36+00:00,7064340b123ba9c9621fc6e531258efa,soccer_epl,Everton – Sunderland,Everton,Sunderland,2026-12-26T15:00:00+00:00,h2h,1,,1.88,1.847,0.0180,0.0211,1.81,750,1.841,0.0211,,,
-2026-12-26T14:31:21+00:00,3b30b37910c1a84cb509453cb81d898d,soccer_efl_champ,Stoke City – Wrexham AFC,Stoke City,Wrexham AFC,2026-12-26T15:00:00+00:00,h2h,X,,3.15,3.115,0.0113,0.0135,3.01,200,,,,,
+2026-12-26T14:31:21+00:00,3b30b37910c1a84cb509453cb81d898d,soccer_efl_champ,Stoke City – Wrexham AFC,Stoke City,Wrexham AFC,2026-12-26T15:00:00+00:00,h2h,X,,3.15,3.115,0.0113,0.0135,3.01,200,3.108,0.0135,,,
