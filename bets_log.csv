@@ -641,4 +641,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-27T13:16:05+00:00,0d2f647dc5341d3308dfff76d331634f,soccer_italy_serie_b,Virtus Entella – Benevento,Virtus Entella,Benevento,2026-12-27T14:00:00+00:00,h2h,X,,3.2,3.166,0.0107,0.0055,3.08,200,3.147,0.0170,,,
 2026-12-27T13:35:35+00:00,f33d44439415cb0af0e83757a222d3fe,soccer_italy_serie_b,US Catanzaro 1929 – Empoli,US Catanzaro 1929,Empoli,2026-12-27T14:00:00+00:00,h2h,1,,1.83,1.787,0.0239,0.0252,1.75,1100,,,,,
 2026-12-27T15:31:12+00:00,5b74cd66d034e40568553b0e702b69f1,soccer_epl,Manchester United – Nottingham Forest,Manchester United,Nottingham Forest,2026-12-27T16:30:00+00:00,h2h,1,,2.18,2.078,0.0492,0.0520,2.04,1550,2.010,0.0847,,,
-2026-12-27T17:15:45+00:00,d82b64ce7620886067e5225b534eaf21,soccer_italy_serie_b,Sampdoria – Hellas Verona,Sampdoria,Hellas Verona,2026-12-27T18:30:00+00:00,h2h,X,,3.15,3.095,0.0179,0.0221,2.99,300,,,,,
+2026-12-27T17:15:45+00:00,d82b64ce7620886067e5225b534eaf21,soccer_italy_serie_b,Sampdoria – Hellas Verona,Sampdoria,Hellas Verona,2026-12-27T18:30:00+00:00,h2h,X,,3.15,3.095,0.0179,0.0221,2.99,300,3.082,0.0221,,,
