@@ -659,4 +659,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-29T18:55:45+00:00,052cf565c951029b5c3a3fb75ba31b62,soccer_efl_champ,Derby County – Sheffield United,Derby County,Sheffield United,2026-12-29T19:45:00+00:00,h2h,1,,3.35,3.288,0.0190,0.0229,3.17,300,3.278,0.0220,,,
 2026-12-29T19:15:47+00:00,067db1607abc4ca9e287b59fcabbcc3f,soccer_england_league2,Walsall – Chesterfield FC,Walsall,Chesterfield FC,2026-12-29T19:45:00+00:00,h2h,2,,2.45,2.414,0.0149,0.0089,2.34,400,2.428,0.0089,,,
 2026-12-29T19:15:47+00:00,9ff1eae910f9d622906b6d019f1a6569,soccer_efl_champ,West Bromwich Albion – Preston North End,West Bromwich Albion,Preston North End,2026-12-29T19:45:00+00:00,totals,Under 2.5,2.5,2.04,2.016,0.0118,0.0118,2.5 1.93/1.96,450,2.016,0.0118,,,
-2026-12-29T19:31:00+00:00,bcbe960e6a5b39536305f784e72be6c9,soccer_epl,Everton – Manchester City,Everton,Manchester City,2026-12-29T20:15:00+00:00,h2h,X,,4.6,4.511,0.0197,0.0247,4.3,200,,,,,
+2026-12-29T19:31:00+00:00,bcbe960e6a5b39536305f784e72be6c9,soccer_epl,Everton – Manchester City,Everton,Manchester City,2026-12-29T20:15:00+00:00,h2h,X,,4.6,4.511,0.0197,0.0247,4.3,200,4.489,0.0247,,,
