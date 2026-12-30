@@ -664,4 +664,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-30T07:01:32+00:00,2b6b1e061864a59d84c05cd379520c95,soccer_england_league1,Blackpool – Doncaster Rovers,Blackpool,Doncaster Rovers,2027-01-01T15:00:00+00:00,h2h,2,,2.48,2.398,0.0343,0.0343,2.3,850,,,,,
 2026-12-30T07:01:32+00:00,71ae98755d91051c7f0644ef3f811520,soccer_epl,Manchester City – Tottenham Hotspur,Manchester City,Tottenham Hotspur,2027-01-03T16:30:00+00:00,h2h,2,,5.2,4.815,0.0799,0.0936,4.4,700,,,,,
 2026-12-30T07:01:32+00:00,b124ae60cde9ff40726f7eba2d907def,soccer_italy_serie_a,Genoa – Monza,Genoa,Monza,2027-01-05T17:30:00+00:00,h2h,2,,3.4,3.231,0.0524,0.0539,3.07,800,,,,,
-2026-12-30T07:25:42+00:00,29b8f0d387bbc9a8a20de52dabbb890a,soccer_australia_aleague,Brisbane Roar – Perth Glory,Brisbane Roar,Perth Glory,2026-12-30T08:40:00+00:00,h2h,1,,1.93,1.906,0.0124,0.0166,1.86,500,,,,,
+2026-12-30T07:25:42+00:00,29b8f0d387bbc9a8a20de52dabbb890a,soccer_australia_aleague,Brisbane Roar – Perth Glory,Brisbane Roar,Perth Glory,2026-12-30T08:40:00+00:00,h2h,1,,1.93,1.906,0.0124,0.0166,1.86,500,1.898,0.0166,,,
