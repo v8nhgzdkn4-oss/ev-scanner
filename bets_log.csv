@@ -668,4 +668,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2026-12-30T12:01:18+00:00,f94ca803c14a81b25a10017e849d67d4,soccer_efl_champ,Middlesbrough – Preston North End,Middlesbrough,Preston North End,2027-01-01T15:00:00+00:00,h2h,2,,11.0,10.377,0.0600,0.0489,8.91,250,10.487,0.0489,,,
 2026-12-30T17:01:14+00:00,0ea1d0cd4cc12174f3633f2004ce3747,soccer_spain_segunda_division,SD Eibar – Real Sociedad B,SD Eibar,Real Sociedad B,2027-01-02T13:00:00+00:00,h2h,2,,5.0,4.696,0.0648,0.0435,4.44,600,,,,,
 2026-12-30T17:01:14+00:00,6c6e37e9f543534624f7d133c221021f,soccer_spain_la_liga,Celta Vigo – Deportivo La Coruña,Celta Vigo,Deportivo La Coruña,2027-01-03T20:00:00+00:00,h2h,2,,4.5,4.289,0.0492,0.0684,4.04,550,,,,,
-2026-12-30T18:20:46+00:00,dd26c58d8d16d61459d2f466db206ed5,soccer_epl,Fulham – Arsenal,Fulham,Arsenal,2026-12-30T19:30:00+00:00,h2h,1,,8.0,7.701,0.0388,0.0382,7.15,200,,,,,
+2026-12-30T18:20:46+00:00,dd26c58d8d16d61459d2f466db206ed5,soccer_epl,Fulham – Arsenal,Fulham,Arsenal,2026-12-30T19:30:00+00:00,h2h,1,,8.0,7.701,0.0388,0.0382,7.15,200,7.706,0.0382,,,
