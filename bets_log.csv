@@ -690,4 +690,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2027-01-01T14:05:43+00:00,492547ec98d3a41f3820acf0f0735516,soccer_england_league1,Barnsley – Notts County,Barnsley,Notts County,2027-01-01T15:00:00+00:00,h2h,2,,2.48,2.405,0.0311,0.0439,2.31,800,2.314,0.0720,,,
 2027-01-01T14:05:43+00:00,1bc2adecf74f1d68e8e32c5d96fdba5b,soccer_efl_champ,West Bromwich Albion – Stoke City,West Bromwich Albion,Stoke City,2027-01-01T15:00:00+00:00,h2h,1,,2.2,2.162,0.0174,0.0193,2.11,550,2.198,0.0007,,,
 2027-01-01T14:20:37+00:00,f965485de2969e890fa437e73a1855f3,soccer_efl_champ,Wrexham AFC – Bolton Wanderers,Wrexham AFC,Bolton Wanderers,2027-01-01T15:00:00+00:00,h2h,X,,3.45,3.401,0.0143,0.0194,3.27,200,3.385,0.0194,,,
-2027-01-01T14:25:31+00:00,e708da29846b3efc546729c5d019bff5,soccer_england_league1,Bromley FC – Stevenage,Bromley FC,Stevenage,2027-01-01T15:00:00+00:00,h2h,1,,3.2,3.144,0.0177,0.0135,3.04,300,,,,,
+2027-01-01T14:25:31+00:00,e708da29846b3efc546729c5d019bff5,soccer_england_league1,Bromley FC – Stevenage,Bromley FC,Stevenage,2027-01-01T15:00:00+00:00,h2h,1,,3.2,3.144,0.0177,0.0135,3.04,300,3.157,0.0135,,,
