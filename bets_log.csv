@@ -698,4 +698,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2027-01-02T07:01:12+00:00,c2478bdbc2c0590f4acf60d1cc4c0f04,soccer_spain_la_liga,Levante – Valencia,Levante,Valencia,2027-01-02T15:15:00+00:00,h2h,X,,3.5,3.332,0.0505,0.0485,3.23,750,,,,,
 2027-01-02T07:01:12+00:00,548e3a827dcbe0ca258fc8b87c6cf651,soccer_italy_serie_a,AS Roma – Frosinone,AS Roma,Frosinone,2027-01-02T17:00:00+00:00,totals,Över 4.5,4.5,2.17,2.101,0.0327,0.0327,4.25 1.85/2.04,1050,,,,,
 2027-01-02T07:01:12+00:00,4c4858db14ce3266a9b1737a2e324590,soccer_germany_bundesliga,Borussia Dortmund – FSV Mainz 05,Borussia Dortmund,FSV Mainz 05,2027-01-08T19:30:00+00:00,h2h,2,,5.25,4.821,0.0889,0.0922,4.44,800,,,,,
-2027-01-02T07:25:30+00:00,bc358fc4a24695acc16dd56d85461328,soccer_australia_aleague,Sydney FC – Brisbane Roar,Sydney FC,Brisbane Roar,2027-01-02T08:40:00+00:00,h2h,1,,1.76,1.736,0.0137,0.0162,1.7,650,,,,,
+2027-01-02T07:25:30+00:00,bc358fc4a24695acc16dd56d85461328,soccer_australia_aleague,Sydney FC – Brisbane Roar,Sydney FC,Brisbane Roar,2027-01-02T08:40:00+00:00,h2h,1,,1.76,1.736,0.0137,0.0162,1.7,650,1.732,0.0162,,,
