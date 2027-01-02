@@ -700,3 +700,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2027-01-02T07:01:12+00:00,4c4858db14ce3266a9b1737a2e324590,soccer_germany_bundesliga,Borussia Dortmund – FSV Mainz 05,Borussia Dortmund,FSV Mainz 05,2027-01-08T19:30:00+00:00,h2h,2,,5.25,4.821,0.0889,0.0922,4.44,800,,,,,
 2027-01-02T07:25:30+00:00,bc358fc4a24695acc16dd56d85461328,soccer_australia_aleague,Sydney FC – Brisbane Roar,Sydney FC,Brisbane Roar,2027-01-02T08:40:00+00:00,h2h,1,,1.76,1.736,0.0137,0.0162,1.7,650,1.578,0.1157,,,
 2027-01-02T07:50:46+00:00,bc358fc4a24695acc16dd56d85461328,soccer_australia_aleague,Sydney FC – Brisbane Roar,Sydney FC,Brisbane Roar,2027-01-02T08:40:00+00:00,totals,Under 2.5,2.5,2.12,2.096,0.0116,0.0116,2.5 1.86/2.03,400,2.277,-0.0688,,,
+2027-01-02T10:15:44+00:00,af77ba575e7ab544baf7f063b89d1d3c,soccer_italy_serie_a,Cagliari – Genoa,Cagliari,Genoa,2027-01-02T11:30:00+00:00,h2h,X,,3.15,3.056,0.0308,0.0311,2.98,550,,,,,
