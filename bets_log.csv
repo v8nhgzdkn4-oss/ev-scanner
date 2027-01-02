@@ -707,4 +707,5 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2027-01-02T13:15:42+00:00,19cd4e77eb4b0ccc0a46af26273d2cc6,soccer_italy_serie_a,Fiorentina – Lazio,Fiorentina,Lazio,2027-01-02T14:00:00+00:00,h2h,X,,4.1,4.010,0.0225,0.0183,3.91,250,4.026,0.0183,,,
 2027-01-02T13:45:42+00:00,65fb374c9824e5fc73c075002d5bf2d9,soccer_epl,Brentford – Crystal Palace,Brentford,Crystal Palace,2027-01-02T15:00:00+00:00,totals,Under 2.5,2.5,2.4,2.340,0.0258,0.0258,2.75 1.88/2.02,700,2.346,0.0232,,,
 2027-01-02T13:45:42+00:00,ffc65ae8ead9100f9beb4b2f1733b70f,soccer_epl,Sunderland – Hull City,Sunderland,Hull City,2027-01-02T15:00:00+00:00,h2h,X,,3.35,3.279,0.0216,0.0210,3.2,350,3.424,-0.0217,,,
-2027-01-02T14:01:05+00:00,04357cc76f851e944bfa1720de056416,soccer_spl,Hearts – Kilmarnock,Hearts,Kilmarnock,2027-01-02T15:00:00+00:00,h2h,2,,8.0,7.872,0.0162,0.0165,7.21,100,,,,,
+2027-01-02T14:01:05+00:00,04357cc76f851e944bfa1720de056416,soccer_spl,Hearts – Kilmarnock,Hearts,Kilmarnock,2027-01-02T15:00:00+00:00,h2h,2,,8.0,7.872,0.0162,0.0165,7.21,100,7.870,0.0165,,,
+2027-01-02T14:05:51+00:00,cada5c8a52a62c6c13d3afe23ca1b4c5,soccer_epl,Nottingham Forest – Fulham,Nottingham Forest,Fulham,2027-01-02T15:00:00+00:00,h2h,X,,3.6,3.554,0.0131,0.0039,3.48,200,,,,,
