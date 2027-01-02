@@ -710,3 +710,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2027-01-02T14:01:05+00:00,04357cc76f851e944bfa1720de056416,soccer_spl,Hearts – Kilmarnock,Hearts,Kilmarnock,2027-01-02T15:00:00+00:00,h2h,2,,8.0,7.872,0.0162,0.0165,7.21,100,8.158,-0.0193,,,
 2027-01-02T14:05:51+00:00,cada5c8a52a62c6c13d3afe23ca1b4c5,soccer_epl,Nottingham Forest – Fulham,Nottingham Forest,Fulham,2027-01-02T15:00:00+00:00,h2h,X,,3.6,3.554,0.0131,0.0039,3.48,200,3.434,0.0484,,,
 2027-01-02T14:10:41+00:00,cada5c8a52a62c6c13d3afe23ca1b4c5,soccer_epl,Nottingham Forest – Fulham,Nottingham Forest,Fulham,2027-01-02T15:00:00+00:00,totals,Under 2.5,2.5,1.78,1.762,0.0102,0.0102,2.25 1.96/1.94,500,1.708,0.0422,,,
+2027-01-02T14:35:32+00:00,b8a1f873d3951ef7d81eac51e422e5e3,soccer_epl,Arsenal – Ipswich Town,Arsenal,Ipswich Town,2027-01-02T15:00:00+00:00,h2h,1,,1.23,1.199,0.0259,0.0236,1.19,2250,,,,,
