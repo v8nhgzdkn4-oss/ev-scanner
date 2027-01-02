@@ -703,4 +703,4 @@ logged_at,event_id,league,match,home,away,kickoff,market,bet,line,odds,fair,ev,e
 2027-01-02T10:15:44+00:00,af77ba575e7ab544baf7f063b89d1d3c,soccer_italy_serie_a,Cagliari – Genoa,Cagliari,Genoa,2027-01-02T11:30:00+00:00,h2h,X,,3.15,3.056,0.0308,0.0311,2.98,550,3.000,0.0500,,,
 2027-01-02T12:01:14+00:00,0adfaae378e6b3c226a470a9b771409e,soccer_epl,Liverpool – Coventry City,Liverpool,Coventry City,2027-01-02T15:00:00+00:00,h2h,2,,13.0,12.334,0.0540,0.0750,10.59,150,,,,,
 2027-01-02T12:01:14+00:00,21f498137d04d93d35bf418f2a99467a,soccer_france_ligue_one,AS Monaco – Nice,AS Monaco,Nice,2027-01-02T20:00:00+00:00,h2h,2,,3.95,3.727,0.0598,0.0714,3.57,750,,,,,
-2027-01-02T12:55:38+00:00,cfbcaad691a9bb0dd489b71b3e36af54,soccer_italy_serie_a,Torino – Venezia,Torino,Venezia,2027-01-02T14:00:00+00:00,h2h,X,,3.45,3.412,0.0113,0.0110,3.32,150,,,,,
+2027-01-02T12:55:38+00:00,cfbcaad691a9bb0dd489b71b3e36af54,soccer_italy_serie_a,Torino – Venezia,Torino,Venezia,2027-01-02T14:00:00+00:00,h2h,X,,3.45,3.412,0.0113,0.0110,3.32,150,3.412,0.0110,,,
